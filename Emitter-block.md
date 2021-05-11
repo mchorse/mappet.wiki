@@ -1,4 +1,4 @@
-Emitter is a Mappet block which emits redstone signal, when given expression evaluates a non-zero value (i.e. not a `0`). It could be used to connect Mappet's expressions with redstone contraptions, for example:
+Emitter is a Mappet block which emits redstone signal, when given expression evaluates a non-zero value (i.e. not a `0`). It could be used to connect Mappet's [expressions](./Expressions) with redstone contraptions, for example:
 
 * Open a redstone door upon completion of a specific quest
 * Extend a platform (using a piston) for parkour when player holds a specific item
@@ -16,7 +16,7 @@ To configure an emitter block, place it down somewhere, and right click it. You'
 
 ### Expression
 
-**Expression** field allows to input an expression that will be executed every 5 ticks (`0.25` seconds). If the given expression evaluates to `0`, then the block won't emit any redstone signal. Otherwise if it evaluates to any value other than `0`, then it will emit redstone signal.
+**Expression** field allows to input an [expression](./Expressions) that will be executed every 5 ticks (`0.25` seconds). If the given expression evaluates to `0`, then the block won't emit any redstone signal. Otherwise if it evaluates to any value other than `0`, then it will emit redstone signal.
 
 ### Radius
 
