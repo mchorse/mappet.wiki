@@ -2,7 +2,7 @@ Crafting table is a mechanism that allows to exchange items between player and v
 
 Crafting table consist out of crafting recipes which describe the trading, i.e. input items get traded to output items.
 
-Crafting tables can be managed in [Mappet dashboard](./Mappet-dashboard). The first panel in the left sidebar opens crafting tables editor.
+Crafting tables can be managed in [Mappet dashboard](./Mappet-dashboard). The first panel in the left sidebar opens crafting table editor.
 
 ## Editing
 
