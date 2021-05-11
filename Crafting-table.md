@@ -42,3 +42,8 @@ In expression condition you can type in an [expression](./Expressions) that allo
 
 ### Crafting hotkey
 
+Crafting hotkey allows you to bind a single key to the recipe so the user could quickly craft some recipes (like ammo).
+
+### Crafting trigger
+
+Crafting trigger allows to bind a [trigger](./Trigger), some action, when a player crafts this specific recipe.
