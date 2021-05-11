@@ -8,5 +8,6 @@
 
 ## Miscellaneous
 
+* [Commands](./Commands)
 * [Expressions](./Expressions)
 * [Trigger](./Trigger)
