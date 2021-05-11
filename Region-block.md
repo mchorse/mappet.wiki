@@ -23,7 +23,7 @@ To configure a region block, place it down somewhere, and right click it. You'll
 
 ### Passable
 
-When disabled, this option allows to make it so player can't enter the region. It will teleport back the player to last position out of the region. Enabled expression allows to control whether player can pass or not (any expression that evaluates to `0` will disable teleportation).
+When disabled, this option allows to make it so player can't enter the region. It will teleport back the player to last position out of the region. Enabled expression allows to control whether players can pass or not (any expression that evaluates to `0` will disable teleportation).
 
 Also when disabled, on enter and on exit triggers, and trigger delay **won't be used**.
 
