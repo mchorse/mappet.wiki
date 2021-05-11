@@ -10,4 +10,5 @@
 
 * [Commands](./Commands)
 * [Expressions](./Expressions)
+* [Mappet dashboard](./Mappet-dashboard)
 * [Trigger](./Trigger)
