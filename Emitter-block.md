@@ -10,7 +10,7 @@ You can acquire an emitter block in Mappet's creative item tab.
 
 ## Configuration
 
-To configure an emitter block, place it down somewhere, and right click it. You'll see following window:
+To configure an emitter block, place it down somewhere, and right click it. You'll see following screen:
 
 ![Emitter block's configuration screen](https://i.imgur.com/7bVWN3T.png)
 
