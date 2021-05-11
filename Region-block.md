@@ -1,4 +1,4 @@
-Region is a Mappet block which allows to add [triggers](./Trigger) to when a player enters or exits the region, configured by the block. Region blocks can be used for variety of things:
+Region is a Mappet block which allows to add [triggers](./Trigger) to when a player enters or exits the region, configured by the block. It also can be used to disallow player from entering the region. Region blocks can be used for variety of things:
 
 * Start the arena when player steps into the middle of the arena
 * Complete a quest upon entering the region
