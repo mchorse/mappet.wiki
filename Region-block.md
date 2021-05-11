@@ -13,6 +13,8 @@ You can acquire a region block in Mappet's creative item tab.
 
 Since region blocks are non solid invisible blocks, it might be hard to find them when creating a map. However, you can see the locations of region blocks (purple blocks) when F3 debug screen is enabled. Additionally, in F3 the volume of the region is displayed as well.
 
+This **works only in creative** mode.
+
 ## Configuration
 
 To configure a region block, place it down somewhere, and right click it. You'll see following screen:
