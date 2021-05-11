@@ -53,4 +53,8 @@ Box's half size allows you to specify the size of the region's box on X, Y and Z
 
 #### Radius and height
 
-Sphere's radius and height allows you to 
+Cylinder's radius and height allows you to change horizontal radius of the cylinder, and its height, respectively. As with box's half size, both radius and height are calculated relative to the offset point so they are half of the size.
+
+#### Ellipsoid radius
+
+Sphere's ellipsoid radius allows you to change horizontal radius of the sphere, and its vertical radius, respectively. As with box's half size, both radii are calculated relative to the offset point so they are half of the size.
