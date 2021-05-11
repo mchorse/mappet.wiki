@@ -13,6 +13,8 @@ You can acquire a trigger block in Mappet's creative item tab.
 
 Since trigger blocks are non solid invisible blocks, it might be hard to find them when creating a map. However, you can see the locations of trigger blocks (yellow cubes) when F3 debug screen is enabled.
 
+This **works only in creative** mode.
+
 ![Trigger block in F3 debug screen](https://i.imgur.com/7Sthny0.png)
 
 ## Configuration
