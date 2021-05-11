@@ -2,9 +2,18 @@
 
 ## Basics
 
+* [States](./States)
 * [Emitter block](./Emitter-block)
 * [Trigger block](./Trigger-block)
 * [Region block](./Region-block)
+
+## Core features
+
+* [Crafting tables](./Crafting-tables)
+* [Quests](./Quests)
+* [Events](./Events)
+* [Dialogues](./Events)
+* [NPCs](./NPCs)
 
 ## Miscellaneous
 
