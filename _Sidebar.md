@@ -12,7 +12,7 @@
 * [Crafting tables](./Crafting-tables)
 * [Quests](./Quests)
 * [Events](./Events)
-* [Dialogues](./Events)
+* [Dialogues](./Dialogues)
 * [Quest chains](./Quest-chains)
 * [NPCs](./NPCs)
 * [Factions](./Factions)
