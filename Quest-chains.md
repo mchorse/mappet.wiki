@@ -12,7 +12,7 @@ It works just like the node editor for dialogue and nodes, however, it provides 
 
 ### Quest node
 
-Once you select a quest node. Beside the common **Title** field, there are also three fields:
+Once you select a quest node beside the common **Title** field, there are also three fields:
 
 * **Quest** field determines the quest by the given ID that will be used to display in the dialogue
 * **Quest giver** is the ID of an NPC, `[subject_id]` if the dialogue shown through `/mp dialogue open` [command](https://github.com/mchorse/mappet/wiki/Commands#mp-dialogue-open-target-id-subject_id), which will give quest, meaning you would be able to see the quest only if the NPC or the `[subject_id]` matches **Quest giver**
