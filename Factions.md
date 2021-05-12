@@ -62,3 +62,11 @@ Here would be the results of picking different faction scores:
 |`>1000000`|Friendly|Friendly|
 
 Hopefully that properly demonstrated this threshold system. Having multiple threshold systems is optional. 2 thresholds is a bare minimum, 3 is optimal and 4 and above is mostly decorative.
+
+## Attitude's description
+
+Here is a list of faction attitudes and what they do:
+
+* `Aggressive` makes the NPCs attack the target entity
+* `Passive` ignores everything and everyone
+* `Friendly` (not used yet) immune to damage dealt by allies and protects allies
