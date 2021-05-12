@@ -72,4 +72,4 @@ As the names state, these individual triggers will be triggered when player acce
 
 It worth noting that there is one special mechanic that you need to know about quests. 
 
-**Once a quest is completed by a player** a `1` will be added to both global and that specific player's state by key `quests.QUEST_ID`. So if I completed a quest by ID `mchorse.intro`, then to both `~` and my player states a `1` will be added to the key `quests.mchorse.intro` (you can verify that by completing a quest and executing `/mp print ~` and `/mp print YOUR_USERNAME`).
+**Once a quest is completed by a player** a `1` will be added to both global and that specific player's state by key `quests.QUEST_ID`. So if I completed a quest by ID `mchorse.intro`, then to both `~` and my player states a `1` will be added to the key `quests.mchorse.intro` (you can verify that by completing a quest and executing `/mp print ~` and `/mp state print YOUR_USERNAME`).
