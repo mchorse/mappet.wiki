@@ -9,7 +9,7 @@ You can acquire a region block in Mappet's creative item tab.
 
 ![Region block](https://i.imgur.com/emuK3YS.png)
 
-### Finding a trigger block
+### Finding a region block
 
 Since region blocks are non solid invisible blocks, it might be hard to find them when creating a map. However, you can see the locations of region blocks (purple blocks) when F3 debug screen is enabled. Additionally, in F3 the volume of the region is displayed as well.
 
