@@ -47,7 +47,7 @@ Objectives are the goals that you give to the player that determine what player 
 
 You can add objectives by pressing ➕ icon to the right of the **Objectives** label. After clicking it, a context menu will popup and you'd be able to select the objective you want to add. If you want to remove an objective, you can right click on its area, and pick the ➖ **Remove this objective** context menu item.
 
-#### Kill objective
+### Kill objective
 
 Kill objective have multiple fields that you need to worry about. Those are: Entity ID, Count and Matching NBT.
 
@@ -62,7 +62,7 @@ And finally text field under **Matching NBT** label allows to input additional N
 
 **ProTip™**: if you want to figure out the Matching NBT tag, the best way to find the variables is to kill that specific mob, pick up its morph, and inspect its NBT data, which you can do it in the morph editor.
 
-#### Collect objective
+### Collect objective
 
 Collect objective have only one field which is an item slot, simply click on the slot, and pick the item. Then player will have to collect this specific item, and as many as it says in the bottom right corner of the item stack.
 
