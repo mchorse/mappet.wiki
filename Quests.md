@@ -4,12 +4,6 @@ Players can view currently taken quests in the player journal (`J` key by defaul
 
 Quests can be managed in [Mappet dashboard](./Mappet-dashboard). The second panel in the left sidebar opens quest editor.
 
-## Special mechanics
-
-It worth noting that there is one special mechanic that you need to know about quests. 
-
-**Once a quest is completed by a player** a `1` will be added to both global and that specific player's state by key `quests.QUEST_ID`. So if I completed a quest by ID `mchorse.intro`, then to both `~` and my player states a `1` will be added to the key `quests.mchorse.intro` (you can verify that by completing a quest and executing `/mp print ~` and `/mp print YOUR_USERNAME`).
-
 ## Editing
 
 Once you pick or create a quest, you'd see an editor like this:
@@ -73,3 +67,9 @@ Keep in mind that if you have custom NBT data on the tag, the player will have t
 And finally, the the last quest options are accept, decline and complete [triggers](./Trigger). 
 
 As the names state, these individual triggers will be triggered when player accepts a quest that was given to them via the `/mp quest accept` command or they accept it from a dialogue, declined it through the `/mp quest decline` command or from the player journal, or completed the quest through the `/mp quest complete` command or via a dialogue.
+
+## Mechanics
+
+It worth noting that there is one special mechanic that you need to know about quests. 
+
+**Once a quest is completed by a player** a `1` will be added to both global and that specific player's state by key `quests.QUEST_ID`. So if I completed a quest by ID `mchorse.intro`, then to both `~` and my player states a `1` will be added to the key `quests.mchorse.intro` (you can verify that by completing a quest and executing `/mp print ~` and `/mp print YOUR_USERNAME`).
