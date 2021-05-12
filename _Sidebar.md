@@ -13,7 +13,9 @@
 * [Quests](./Quests)
 * [Events](./Events)
 * [Dialogues](./Events)
+* [Quest chains](./Quest-chains)
 * [NPCs](./NPCs)
+* [Factions](./Factions)
 
 ## Miscellaneous
 
