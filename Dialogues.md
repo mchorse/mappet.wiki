@@ -1,4 +1,4 @@
-Dialogues are basically programmable [node systems](./Nodes) that allows you to create a progressing conversation for your adventure maps. Dialogues are based on event node system so it's possible to execute different actions, or provide different dialogue branches depending on player's state.
+Dialogues are basically programmable [node systems](./Nodes) that allow you to create a progressing conversations for your adventure maps. Dialogues are based on event node system so it's possible to execute different actions, or provide different dialogue branches depending on player's state.
 
 Dialogues can be triggered either from [triggers](./Trigger) or via `/mp dialogue open` [command](https://github.com/mchorse/mappet/wiki/Commands#dialogue-commands).
 
@@ -12,7 +12,7 @@ Once you pick or create a dialogue, you'd see an editor like this:
 
 Dialogue node system supports following types of nodes:
 
-* **All** nodes (for exception of **Timer node**)
+* **All** event nodes (for exception of **Timer node**)
 * **Reply** node allows to provide dialogue reply options that player can pick from
 * **Reaction** node allows to provide dialogue reaction to whomever you have dialogue with
 * **Crafting** node allows to provide crafting table that will be offered to the player to trade
@@ -38,5 +38,20 @@ Quest node offers quest(s) to the player based on the quest chain by given ID un
 
 ## Hierarchy
 
-Same as with events, you have to [specify the main node](./Events#hierarchy). However, beside specifying main node there are some specific order of node execution you must follow.
+Same as with events, you have to [specify the main node](./Events#hierarchy). However, beside specifying main node there are some specific order of node execution you must follow. Take a look at this example: 
 
+![Sample dialogue](https://i.imgur.com/GO9qmEl.png)
+
+For every stage in the dialogue, you need to have one Reaction node and either:
+
+* One Quest node
+* One Crafting node
+* One or more Reply nodes
+
+You have to have at least **one of those** connected to a Reaction node indirectly. Consider following dialogue:
+
+![Sample dialogue with more complexity](https://i.imgur.com/GDrmfVv.png)
+
+You can have additional Condition, Switch and Command nodes anywhere coming out of Reply, Reaction, Craft and Quest nodes, or even in between. The most important part is that per every dialogue stage you'd have one Reaction node connected to multiple Reply nodes, or a single Craft or Quest nodes. However, **Reaction node should never be connected to another Reaction node** without passing through a Reply, Craft or Quest nodes otherwise you'll have inconsistencies.
+
+The final thing to note is that you should connect Reply, Crafting or Quest nodes to another Reaction node when you want to redirect the dialogue back, as you can see with the `quest` node that is connected back to `Hi!`. Which will return the place back to the beginning of the dialogue. If there will be no Reply, Crafting or Quest nodes down the line, then **the dialogue will end**.
