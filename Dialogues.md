@@ -55,3 +55,9 @@ You have to have at least **one of those** connected to a Reaction node indirect
 You can have additional Condition, Switch and Command nodes anywhere coming out of Reply, Reaction, Craft and Quest nodes, or even in between. The most important part is that per every dialogue stage you'd have one Reaction node connected to multiple Reply nodes, or a single Craft or Quest nodes. However, **Reaction node should never be connected to another Reaction node** without passing through a Reply, Craft or Quest nodes otherwise you'll have inconsistencies.
 
 The final thing to note is that you should connect Reply, Crafting or Quest nodes to another Reaction node when you want to redirect the dialogue back, as you can see with the `quest` node that is connected back to `Hi!`. Which will return the place back to the beginning of the dialogue. If there will be no Reply, Crafting or Quest nodes down the line, then **the dialogue will end**.
+
+## Mechanics
+
+It worth noting that there is one special mechanic that you need to know about dialogues. 
+
+**Once a dialogue is opened by a player** a `1` will be added to that player's state by key `dialogue.DIALOGUE_ID`. So if a player opened dialogue `mchorse.greetings`, then to the player states a `1` will be added to the key `dialogue.mchorse.greetings` (you can verify that by opening a dialogue and executing `/mp state print YOUR_USERNAME`).
