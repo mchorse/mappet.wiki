@@ -1,4 +1,4 @@
-Trigger is a component of many Mappet features which allow you to bind a sound event, a programmable event, a command and/or a dialogue. It looks something like this:
+Trigger is a component of many Mappet features which allows you to bind a sound event, a programmable event, a command and/or a dialogue. It looks something like this:
 
 ![Trigger form](https://i.imgur.com/9A0sUqn.png)
 
