@@ -54,3 +54,13 @@ Timer node allows to delay the execution of the node system by given amount of t
 ## Hierarchy
 
 There are no restriction to the hierarchy, or how the nodes should be arranged in a specific order, however, for the event node to start, you need to specify the main node as described [on the Nodes](https://github.com/mchorse/mappet/wiki/Nodes#marking-the-node-as-main) page.
+
+## Passing custom data
+
+`/mp event trigger` [command](./Commands#mp-event-trigger-target-id-data) has an optional argument called `[data]`. There you can pass some arbitrary NBT data which can be used within the event. For example, let's say I have a Switch node somewhere within the event that I want to control from outside, something like this:
+
+![Custom variable](https://i.imgur.com/ORa6Z5O.png)
+
+So now, I can pass that variable using the last argument through NBT like this:
+
+```
