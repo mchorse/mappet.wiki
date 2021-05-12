@@ -33,9 +33,23 @@ When command gets executed, if there was no error, then it will pass the executi
 
 ![Binary mode in action](https://i.imgur.com/cdrc8bU.png)
 
-## Condition node
+### Condition node
 
-Condition node evaluates its [expression](./Expressions), and depending on the resulted value it will pass the execution. If the resulted value is a non-zero (anything but `0`).
+Condition node evaluates its [expression](./Expressions), and depending on the resulted value it will pass the execution. If the resulted value is a non-zero (anything but `0`) then it will execute all of its connected input (child) nodes. If the expression evaluates to `0`, then no nodes will be executed. Same as with command node, **Binary** toggle allows to change the behavior from all-or-none execution to first-or-second node.
+
+Using binary, you can create `if-elseif-else` like this:
+
+![if-elseif-else execution](https://i.imgur.com/LN7FpUq.png)
+
+### Switch node
+
+Switch node is similar to condition node, but instead of passing execution using either to all-or-none or binary model, it instead evaluates its [expression](./Expressions) and passes the execution to the child node at index of the resulted value. For example, let's say you want to randomly pass the execution to one of 3 command nodes. This can be achieved by inputting `floor(random(0, 3))` into the switch node, and you get something like this:
+
+![Random execution](https://i.imgur.com/xbnrp9B.png)
+
+### Timer node
+
+Timer node allows to delay the execution of the node system by given amount of ticks. If you want to execute some commands gradually, you can use this node to delay commands.
 
 ## Hierarchy
 
