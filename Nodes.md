@@ -26,6 +26,8 @@ Once two nodes are selected, ensure that the top node has lighter blue selection
 
 Great! As you can see based on the node connection flow animation, the bottom node is being the input node, because the flow animation circulates into the direction of the input node, and the top node is the output node. If you want to untie these two nodes, what you have to do is to select again first the bottom node, and then the top node, and either press `U` to unconnect, or right click and **Untie selected**.
 
+**Note**: nodes an be connected circularly, however **no node can be tied to itself**.
+
 ### Marking the node as main
 
 In [event](./Events) and [dialogue](./Dialogues) node systems, you have to specify a main node, that's the node from which the entire execution flow starts. To mark a node as a main simply select a node (by clicking it) and press `M` on the keyboard. That will mark the node as main, and it will have this arrow down icon:
