@@ -1,5 +1,7 @@
 Quests is a mechanism for to make players do something for a reward. You can use this mechanism to either reward player with cool loot, or immerse players into the lore through stories using quest chains.
 
+Players can view currently taken quests in the player journal (`J` key by default) screen, quests can be taken and completed either through [dialogues](./Dialogues) and quest chains (see below) and `/mp quest` [subcommands](./Commands#quest-commands).
+
 Quests can be managed in [Mappet dashboard](./Mappet-dashboard). The second panel in the left sidebar opens quest editor.
 
 ## Editing
@@ -30,4 +32,6 @@ Cancelable toggle determines whether quest can be declined by the player in the 
 
 ![Decline button is grayed out](https://i.imgur.com/mcmf7Mi.png)
 
-### ...
+### Triggers
+
+And finally, the the last quest options are accept, decline and complete [triggers](./Trigger). As the names state, these individual triggers will be triggered when player accepts a quest that was given to them via the command or they accept it from a dialogue, declined it through a command or from player journal, or completed the quest through commands or via dialogue.
