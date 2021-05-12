@@ -64,3 +64,7 @@ There are no restriction to the hierarchy, or how the nodes should be arranged i
 So now, I can pass that variable using the last argument through NBT like this:
 
 ```
+/mp event trigger @r fire {input:2}
+```
+
+This particular command will pass the `input` with value of `2`, and according to the switch node, it will pass the execution to the node at index `2` (the most right). You can input only numerical and string values into `[data]`. Compound and list tags **are not supported**!
