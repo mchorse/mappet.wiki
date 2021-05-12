@@ -2,7 +2,6 @@
 
 ## Basics
 
-* [States](./States)
 * [Emitter block](./Emitter-block)
 * [Trigger block](./Trigger-block)
 * [Region block](./Region-block)
@@ -23,4 +22,5 @@
 * [Expressions](./Expressions)
 * [Mappet dashboard](./Mappet-dashboard)
 * [Nodes](./Nodes)
+* [States](./States)
 * [Trigger](./Trigger)
