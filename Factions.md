@@ -36,7 +36,7 @@ Once the relation to other faction was added, you can toggle the attitude. To re
 
 ### Its own relationship
 
-By clicking **Configure its own relation...** button, an overlay will popup. There you can edit the relation ship for the player depending on the threshold scores. 
+By clicking **Configure its own relation...** button, an overlay will popup. There you can edit the relationship for the player depending on the threshold scores. 
 
 You can create new thresholds by right clicking on the left part of the overlay under **Faction relation editor** title. There you can also remove currently selected relation threshold. You can also sort the position of threshold by **drag-and-dropping** them in the list.
 
