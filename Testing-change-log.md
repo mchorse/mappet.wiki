@@ -27,7 +27,7 @@ You need **to be aware of following changes** when updating from `-dev1` to `-de
 * Added a toggle [to disallow user closing dialogue](./Dialogues#disallowing-player-to-close-the-dialogue) until they reach the end
 * Added an option to reaction dialogue nodes to [mark reading of the dialogue](./Dialogues#dialogue-reading) (writing to states)
 * Added event hotkeys which allow to trigger events when a player presses a key
-* Added [checker](./Checkers) component which is a hybrid between [expressions](./Expressions) and [conditions](./Conditions)
+* Added [checker](./Checker) component which is a hybrid between [expressions](./Expressions) and [conditions](./Conditions)
 
 ## 💡 QoL
 
