@@ -6,7 +6,7 @@ Conditions are available in every [checker](./Checker) component.
 
 Conditions can have multiple condition blocks, which examine the current context and return a boolean value (which basically means yes or no, on or off, positive or negative, `true` or `false`, `1` or `0`). 
 
-Condition goes over those blocks and evaluate them one by one from **top to bottom**. By default if all blocks return a positive then condition works and enables whatever it should've enabled (for example enabling redstone signal in an [emitter](./Emitter-block)). However, individual blocks can be inverted or compared using OR (meaning instead comparing using OR instead of AND).
+Condition goes over those blocks and evaluate them one by one from **top to bottom**. By default if all blocks return a positive then condition works and enables whatever it should've enabled (for example enabling redstone signal in an [emitter](./Emitter-block)). Individual blocks can be inverted or compared using OR (meaning instead comparing using OR instead of AND), and even nested by using [condition](./Conditions#condition-block) block.
 
 ### Demonstration
 
