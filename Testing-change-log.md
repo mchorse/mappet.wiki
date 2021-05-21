@@ -1,4 +1,4 @@
-This document covers technical changes made to Mappet over testing periods so that you could have an insight of what was broken in between dev-builds. 
+This document covers technical changes made to Mappet over testing periods so that you could have an insight of what was added, changed, fixed and most importantly broken in between dev-builds. 
 
 When updating, **make sure to back up your worlds**!
 
