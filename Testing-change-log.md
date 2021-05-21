@@ -15,6 +15,17 @@ You need **to be aware of following changes** when updating from `-dev1` to `-de
 
 * Added custom objective messages to all quest objectives
 * Added new state objective which allows give an objective when player or global state changes
+* Added support of expression parsing within dialogue reactions and phrases
+* Added condition editor with following condition blocks:
+    * **Quest** block, it allows to check for quest on specific player being complete, present or not present.
+    * **State** block, it allows to check the value of the state
+    * **Dialogue** block, it allows to check whether a dialogue (or its sub dialogue) was read
+    * **Faction** block, it allows to check faction state of a player
+    * **Item** block, it allows to check inventory of a player
+    * **Condition** block, it allows to nest conditions
+    * **World time** block, it allows to check world's time
+* Added a toggle do disallow user closing dialogue until they reach the end
+* Added an option to reaction dialogue nodes to mark reading of the dialogue (writing to states)
 
 ### QoL
 
@@ -22,7 +33,22 @@ You need **to be aware of following changes** when updating from `-dev1` to `-de
     * When selected one node, it will untie all of its children nodes (connections from bottom side)
     * When selected two nodes, it will untie these two from each other
 * Added display of quest, faction, crafting table, and other IDs when in creative mode
+* Added an ability to drag and drop node connections from top and bottom of nodes
+* Added **Sort input nodes left-to-right** context menu and keybind in node editor to sort children node indices from left-to-right
+* Added labels and animations to call user for action
+* Added modal pickers to most of the fields to pick quest, dialogue, event, faction, quest chain and crafting table IDs without having to input them manually
+* Added colors and shadows to some context menus
+* Added ability to copy/paste crafting tables, quests, events, dialogues, NPCs, factions and quest chains by right clicking on the ID list on the right
 * Changed layout of NPC editor to be like in McLib
+* Changed trigger layout to be more compact and intuitive
+* Changed scrolling speed in some modals
+* Changed dialogue to allow only reaction with no replies, quests or crafting (user may close the screen with Escape afterwards)
+* Changed NPC tool to:
+    * Right click on ground to place NPC from the NPC and state configuration, and edit it immediately
+    * Sneak + right click on an NPC to remove NPC
+    * Sneak + right click on ground to place NPC from the NPC and state configuration
+* Moved NPC ID, unique (still not used) and path finding distance to NPC state
+* Moved states editing to a separate modal
 
 ### Fixes
 
@@ -30,4 +56,6 @@ You need **to be aware of following changes** when updating from `-dev1` to `-de
 * Fixed the label for `M` keybind saying remove selected
 * Fixed `/mp data clearing` happens twice on players that were present 
 * Fixed NPCs name being `entity.npc.name`
+* Fixed NPC `follow` property not working with player usernames
+* Fixed crafting triggers not working with dialogue's context
 * Remove `mappet:npc` entity from the morph system
