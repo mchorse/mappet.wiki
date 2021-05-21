@@ -9,7 +9,7 @@ When updating, **make sure to back up your worlds**!
 You need **to be aware of following changes** when updating from `-dev1` to `-dev2`:
 
 * NPC ID was transferred to the state, so Matching NBT in kill objectives should be changed from `{NpcId:"%NPC_ID%"}` to `{State:{Id:"%NPC_ID%"}}`
-* Most of the fields that accepted expressions were transformed into a hybrid between expressions and condition editor, so in case expressions went missing, you'll have to manually retype them from let's say `"dialogue_read(\"test\", subject)"` into `{Expression:"dialogue_read(\"test\", subject)",Mode:1}`
+* Most of the fields that accepted expressions were transformed into a hybrid between expressions and condition editor, so in case expressions went missing, you'll have to manually retype them from let's say `"dialogue_read(\"test\", subject)"` into `{"Expression":"dialogue_read(\"test\", subject)","Mode":1}` within JSON files.
 
 ## 🥵 New features 
 
