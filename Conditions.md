@@ -1,4 +1,4 @@
-Conditions is a Mappet mechanism that allows to check something, kind of like [expressions](./Expressions) do, but using GUI and blocks. If you're not good with coding, you may try using conditions instead of expressions.
+Conditions is a Mappet mechanism that allows to check something, kind of like [expressions](./Expressions) do, but using GUI and different condition blocks. If you're not good with coding, you may try using conditions instead of expressions.
 
 Conditions are available in every [checker](./Checker) component.
 
