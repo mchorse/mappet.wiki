@@ -52,7 +52,7 @@ The field under **Count** determines how many entities matching by the Entity ID
 And finally text field under **Matching NBT** label allows to input additional NBT data that will be compared against the killed entity. For example:
 
 * If you want to target a baby zombie, you'd need to specify `minecraft:zombie` in the entity ID picker and `{IsBaby:1b}` into the **Matching NBT** field.
-* If you want to target a Mappet NPC with `test` NPC ID, you'd need to specify `mappet:npc` in the entity ID picker and `{NpcId:"test"}` into the **Matching NBT** field.
+* If you want to target a Mappet NPC with `test` NPC ID, you'd need to specify `mappet:npc` in the entity ID picker and `{State:{Id:"test"}}` into the **Matching NBT** field.
 
 **ProTip™**: if you want to figure out the Matching NBT tag, the best way to find the variables is to kill that specific mob, pick up its morph, and inspect its NBT data, which you can do it in the morph editor.
 
