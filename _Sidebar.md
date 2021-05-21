@@ -19,6 +19,7 @@
 
 ## Miscellaneous
 
+* [Checker](./Checker)
 * [Commands](./Commands)
 * [Expressions](./Expressions)
 * [Mappet dashboard](./Mappet-dashboard)
