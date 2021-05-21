@@ -16,8 +16,8 @@ You need **to be aware of following changes** when updating from `-dev1` to `-de
 * Added [custom objective messages](./Quests#custom-objective-messages) to all quest objectives
 * Added new [state objective](./Quests#state-objective) which allows give an objective when player or global state changes
 * Added [support of expression parsing](./Dialogues#content-expressions) within dialogue reactions and phrases
-* Added condition editor with following condition blocks:
-    * **Quest** block, it allows to check for quest on specific player being complete, present or not present.
+* Added [condition editor](./Conditions) with following condition blocks:
+    * **Quest** block, it allows to check for quest on specific player being complete, present or not present
     * **State** block, it allows to check the value of the state
     * **Dialogue** block, it allows to check whether a dialogue (or its sub dialogue) was read
     * **Faction** block, it allows to check faction state of a player
