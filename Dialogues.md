@@ -8,7 +8,7 @@ Dialogues can be managed in [Mappet dashboard](./Mappet-dashboard). The fourth p
 
 Once you pick or create a dialogue, you'd see an editor like this:
 
-![Dialogue editor](https://i.imgur.com/vbNscqe.png)
+![Dialogue editor](https://i.imgur.com/aKwiXLJ.png)
 
 Dialogue node system supports following types of nodes:
 
@@ -17,6 +17,8 @@ Dialogue node system supports following types of nodes:
 * **Reaction** node allows to provide dialogue reaction to whomever you have dialogue with
 * **Crafting** node allows to provide crafting table that will be offered to the player to trade
 * **Quest** node allows to provide quests that will be offered to the player to take or complete
+
+**Can be closed** toggle allows to control whether the player can close dialogue screen (by pressing **Escape** key) in the middle of the dialogue (but not in the end).
 
 ### Reply node
 
