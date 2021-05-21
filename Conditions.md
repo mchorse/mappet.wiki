@@ -2,6 +2,37 @@ Conditions is a Mappet mechanism that allows to check something, kind of like [e
 
 Conditions are available in every [checker](./Checker) component.
 
+## Mechanics
+
+Conditions can have multiple condition blocks, which examine the current context and return a boolean value (which basically means yes or no, on or off, positive or negative, `true` or `false`, `1` or `0`). 
+
+Condition goes over those blocks and evaluate them one by one from **top to bottom**. By default if all blocks return a positive then condition works and enables whatever it should've enabled (for example enabling redstone signal in an [emitter](./Emitter-block)). However, individual blocks can be inverted or compared using OR (meaning instead comparing using OR instead of AND).
+
+### Demonstration
+
+Let's say we have following condition:
+
+![Simple condition](https://i.imgur.com/o9cT6dH.png)
+
+By default, this will read as: if player "Holds a Grass Block" **and** "Is day?" Only in case when all of these conditions are **true**, i.e. the player is actually holding a block and it's day (the world time is between `0` and `12000`).
+
+This scenario can be summarized by following table:
+
+|Block|Result|
+|-|-|
+|Holds Grass Block|`true`|
+|Is day?|`true`|
+
+But once one of those becomes `false`, for example player stops holding a grass block, then the condition will return a negative result. But, if you want the player to hold grass block or it should be day, in that case you'll need to mark "Is day?" block as OR like this:
+
+![Marking as OR](https://i.imgur.com/ZOHJIyR.png)
+
+Then the condition will send positive result either if the player will hold a grass block or it's day, and it will read as: if player "Holds a Grass Block" **or** "Is day?" The ❗ allows to invert the result, so if we'll go to "Holds Grass Block" block and enable inversion:
+
+![Marking as NOT](https://i.imgur.com/vUtvBsH.png)
+
+Then the condition will read as: if player not "Holds a Grass Block" **or** "Is day?" So the emitter will emit the redstone signal only if the player doesn't hold a grass block or it's day. If you'll add into this nested condition it will get even more crazier, so what I would recommend is *reading* those blocks and seeing if it makes sense.
+
 ## Editing
 
 When a checker component is toggled in a condition state (when **Edit condition...** button is present) click on the **Edit condition...** button and it will open condition editor modal:
@@ -25,6 +56,8 @@ At the moment of writing of this documentation, condition editor supports follow
 * **Item** condition block, this block allows to check whether a player holds, equips or has an item in the inventory.
 * **World time** condition block, this block allows to check world's time.
 * **Condition** condition block, this block allows to setup nested conditions.
+
+Every condition block has two icon buttons similar to ❗ and 🔀 emojis. ❗ allows you to inverse the result of the block, while 🔀 allows you to mark the block to be combined with previous result using OR instead of AND.
 
 ### Quest block
 
@@ -68,6 +101,10 @@ Time condition mode can be:
 * **Is day?** checks whether it's day in the world (`0` — `12000`).
 * **Is night?** checks whether it's night in the world (`12000` — `24000`).
 * **Range** checks whether world's time is between minimum (the left field) and maximum (the right field).
+
+### Condition block
+
+In a condition time block, you can edit the nested condition by clicking **Edit condition...** button which will open another condition editor on top of current condition editor. There you can edit conditions.
 
 ## Targeting
 
