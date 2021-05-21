@@ -39,7 +39,7 @@ When a checker component is toggled in a condition state (when **Edit condition.
 
 ![Empty condition editor](https://i.imgur.com/jEvG8cJ.png)
 
-By right clicking where it says **Right click here...** and **Add a condition...** will allow you to add a condition. Try adding a World time condition block. After adding on the left you would see condition block list and condition block editor on the right.
+By right clicking where it says **Right click here...** and **Add a condition...** will allow you to add a condition. Try adding a World time condition block. After adding the block, on the left you will see condition block list, and on the right the condition block editor.
 
 ![Condition editor](https://i.imgur.com/mzJFtFx.png)
 
