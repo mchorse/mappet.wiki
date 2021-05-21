@@ -1,6 +1,6 @@
 Dialogues are basically programmable [node systems](./Nodes) that allow you to create a progressing conversations for your adventure maps. Dialogues are based on event node system so it's possible to execute different actions, or provide different dialogue branches depending on player's state.
 
-Dialogues can be triggered either from [triggers](./Trigger) or via `/mp dialogue open` [command](https://github.com/mchorse/mappet/wiki/Commands#dialogue-commands).
+Dialogues can be triggered either from [triggers](./Trigger) or via `/mp dialogue open` [command](https://github.com/mchorse/mappet/wiki/Commands#dialogue-commands). Same as with [events](./Events), dialogue also has a [context](./Events#event-context).
 
 Dialogues can be managed in [Mappet dashboard](./Mappet-dashboard). The fourth panel in the left sidebar opens dialogue editor.
 
