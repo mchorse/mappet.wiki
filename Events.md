@@ -55,7 +55,36 @@ Timer node allows to delay the execution of the node system by given amount of t
 
 There are no restriction to the hierarchy, or how the nodes should be arranged in a specific order, however, for the event node to start, you need to specify the main node as described [on the Nodes](https://github.com/mchorse/mappet/wiki/Nodes#marking-the-node-as-main) page.
 
-## Passing custom data
+## Event context
+
+When events (or [dialogues](./Dialogues)) get triggered from somewhere some data gets passed into the event. There are two main variables that get into the context which are:
+
+* `subject` is the initiator of the event, for example, it's player on whom upon event was triggered via `/mp event trigger`.
+* `object` is an additional entity that was triggered with an event, for example in case with **On NPC interact trigger** the NPC which got right clicked is `subject` and `object` is the player that right clicked that NPC.
+
+`subject` and `object` are UUID strings that can be used in commands or [expressions](./Expressions). Target buttons within [condition blocks](./Conditions) in **Subject** and **Object** states can be used in the same way.
+
+#### Using with commands
+
+Let's say you have an event that has a Command node which you want to teleport the player two blocks up. You can input following command into the node:
+
+```
+/tp ${subject} ~ ~2 ~
+```
+
+And execute `/mp event trigger @r EVENT` and it should teleport a random player two blocks up.
+
+#### Using with expressions
+
+Let's say you have an event that has a Condition node which you want to use to check whether player has `10` HP (`5` hearts):
+
+```
+player_hp(subject) >= 10
+```
+
+And execute `/mp event trigger @r EVENT` and if the player has more than or `5` hearts, then that Condition node will continue execution, and if not then not.
+
+### Passing custom data
 
 `/mp event trigger` [command](./Commands#mp-event-trigger-target-id-data) has an optional argument called `[data]`. There you can pass some arbitrary NBT data which can be used within the event. For example, let's say I have a Switch node somewhere within the event that I want to control from outside, something like this:
 
