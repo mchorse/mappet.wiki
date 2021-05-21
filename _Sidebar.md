@@ -20,6 +20,7 @@
 
 * [Checker](./Checker)
 * [Commands](./Commands)
+* [Conditions](./Conditions)
 * [Expressions](./Expressions)
 * [Mappet dashboard](./Mappet-dashboard)
 * [Nodes](./Nodes)
