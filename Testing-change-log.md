@@ -2,16 +2,16 @@ This document covers technical changes made to Mappet over testing periods so th
 
 When updating, **make sure to back up your worlds**!
 
-## `-dev1` to `-dev2`
+# `-dev1` to `-dev2`
 
-### Breaking changes
+## Breaking changes
 
 You need **to be aware of following changes** when updating from `-dev1` to `-dev2`:
 
 * NPC ID was transferred to the state, so Matching NBT in kill objectives should be changed from `{NpcId:"%NPC_ID%"}` to `{State:{Id:"%NPC_ID%"}}`
 * Most of the fields that accepted expressions were transformed into a hybrid between expressions and condition editor, so in case expressions went missing, you'll have to manually retype them from let's say `"dialogue_read(\"test\", subject)"` into `{Expression:"dialogue_read(\"test\", subject)",Mode:1}`
 
-### New features
+## New features
 
 * Added custom objective messages to all quest objectives
 * Added new state objective which allows give an objective when player or global state changes
@@ -27,7 +27,7 @@ You need **to be aware of following changes** when updating from `-dev1` to `-de
 * Added a toggle do disallow user closing dialogue until they reach the end
 * Added an option to reaction dialogue nodes to mark reading of the dialogue (writing to states)
 
-### QoL
+## QoL
 
 * Added additional handling to untie method:
     * When selected one node, it will untie all of its children nodes (connections from bottom side)
@@ -50,7 +50,7 @@ You need **to be aware of following changes** when updating from `-dev1` to `-de
 * Moved NPC ID, unique (still not used) and path finding distance to NPC state
 * Moved states editing to a separate modal
 
-### Fixes
+## Fixes
 
 * Fixed crash when clearing or removing an item slot in crafting creative screen
 * Fixed the label for `M` keybind saying remove selected
