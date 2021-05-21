@@ -18,6 +18,8 @@ Dialogue node system supports following types of nodes:
 * **Crafting** node allows to provide crafting table that will be offered to the player to trade
 * **Quest** node allows to provide quests that will be offered to the player to take or complete
 
+#### Disallowing player to close the dialogue
+
 **Can be closed** toggle allows to control whether the player can close dialogue screen (by pressing **Escape** key) in the middle of the dialogue (but not in the end).
 
 ### Reply node
