@@ -22,11 +22,29 @@ Dialogue node system supports following types of nodes:
 
 Reply node provides reply that player can pick from to a specific dialogue reaction. **Content** field allows you to provide the text that a player will be replying to the dialogue. You can use same formatting as with [quest's description](./Quests#descriptions-formatting). While the color picker underneath allows you to set the main text color.
 
+#### Content expressions
+
+You can also use [expressions](./Expressions) within the **content** field, for example you can say use `world_is_day()` to say "good morning" or "good night" just like this:
+
+```
+${world_is_day() ? "Hello" : "Good night"}! Looks like you're like planning to travel somewhere. Where are you going?
+```
+
+And depending on the time of the day it will say "Hello!" or "Good night!" If there isn't enough space to edit the **Content** you can right click on the field to **Edit in fullscreen...**
+
 ### Reaction node
 
-Reaction node provides a reaction to either dialogue initiation or to a reply. **Content** field allows you to provide the text that a player will be replying to the dialogue. You can use same formatting as with [quest's description](./Quests#descriptions-formatting). While the color picker underneath allows you to set the main text color.
+Reaction node provides a reaction to either dialogue initiation or to a reply. **Content** field allows you to provide the text that a player will be replying to the dialogue. You can use same formatting as with [quest's description](./Quests#descriptions-formatting). While the color picker underneath allows you to set the main text color. Same as with reply, you can use [expressions](./Dialogues#content-expressions).
 
 And the Pick | Edit buttons underneath allow you to pick a morph that will be displayed in the dialogue screen on the right of the main panel. You can use any morph, however, `particle` with vanilla emission mode and `snowstorm` morphs **won't work**! Other morph features like pose animations should be working when transitioning to the next reaction after player picked a reply.
+
+#### Dialogue reading
+
+Reaction nodes also have two fields related to marking dialogue branches as read. **Mark read** toggle allows to mark dialogue as read by writing (adding `1`) to player's [states](./States) with key `dialogues.DIALOGUE_ID` (where `DIALOGUE_ID` is the name of the dialogue). 
+
+**Marker** field allows to mark a specific branch as read which will be written (adding `1`) to player's [states](./States) with key `dialogues.DIALOGUE_ID:MARKER` (where `DIALOGUE_ID` is the name of the dialogue, and `MARKER` is whatever you provided). 
+
+Both of these states you can check either by using `dialogue_read("dialogues.DIALOGUE_ID", subject)` (or with custom marker `dialogue_read("dialogues.DIALOGUE_ID:MARKER", subject)`) [expression](./Expressions#dialogue-functions) or using dialogue read condition block.
 
 ### Crafting node
 
@@ -48,16 +66,12 @@ For every stage in the dialogue, you need to have one Reaction node and either:
 * One Crafting node
 * One or more Reply nodes
 
-You have to have at least **one of those** connected to a Reaction node indirectly. Consider following dialogue:
+You have to have at least **one of those** connected to a Reaction node indirectly. **However**, in the end of the dialogue, they are optional. When there are no replies, quest or crafting nodes in the end it will simply display the content of reaction and will tell player `Press Esc key to close the dialogue...`. 
+
+Consider following dialogue:
 
 ![Sample dialogue with more complexity](https://i.imgur.com/GDrmfVv.png)
 
-You can have additional Condition, Switch and Command nodes anywhere coming out of Reply, Reaction, Craft and Quest nodes, or even in between. The most important part is that per every dialogue stage you'd have one Reaction node connected to multiple Reply nodes, or a single Craft or Quest nodes. However, **Reaction node should never be connected to another Reaction node** without passing through a Reply, Craft or Quest nodes otherwise you'll have inconsistencies.
+You can have additional Condition, Switch and Command nodes anywhere coming out of Reply, Reaction, Craft and Quest nodes, or even in between. The most important part is that per every dialogue stage you'd have one Reaction node connected to multiple Reply nodes, or a single Craft or Quest nodes. However, **Reaction node should never be connected to another Reaction node** without passing through a Reply, Craft or Quest nodes otherwise only the latest reaction node will get counted.
 
-The final thing to note is that you should connect Reply, Crafting or Quest nodes to another Reaction node when you want to redirect the dialogue back, as you can see with the `quest` node that is connected back to `Hi!`. Which will return the place back to the beginning of the dialogue. If there will be no Reply, Crafting or Quest nodes down the line, then **the dialogue will end**.
-
-## Mechanics
-
-It worth noting that there is one special mechanic that you need to know about dialogues. 
-
-**Once a dialogue is opened by a player** a `1` will be added to that player's state by key `dialogue.DIALOGUE_ID`. So if a player opened dialogue `mchorse.greetings`, then to the player states a `1` will be added to the key `dialogue.mchorse.greetings` (you can verify that by opening a dialogue and executing `/mp state print YOUR_USERNAME`).
+The final thing to note is that you should connect Reply, Crafting or Quest nodes to another Reaction node when you want to redirect the dialogue back, as you can see with the `quest` node that is connected back to `Hi!`. Which will return the place back to the beginning of the dialogue. If there will be no Reaction node down connection out of a Reply, Crafting or Quest nodes, then **the dialogue will end**.
