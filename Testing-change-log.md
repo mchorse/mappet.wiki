@@ -26,6 +26,7 @@ You need **to be aware of following changes** when updating from `-dev1` to `-de
     * **World time** block, it allows to check world's time
 * Added a toggle do disallow user closing dialogue until they reach the end
 * Added an option to reaction dialogue nodes to mark reading of the dialogue (writing to states)
+* Added event hotkeys which allow to trigger events when a player presses a key
 
 ## QoL
 
