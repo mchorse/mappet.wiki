@@ -43,19 +43,19 @@ By right clicking where it says **Right click here...** and **Add a condition...
 
 ![Condition editor](https://i.imgur.com/mzJFtFx.png)
 
-By right clicking you can also remove and copy/paste conditions. If you have multiple condition blocks in the list you can sort by drag and dropping.
+By right clicking you can also remove and copy/paste conditions. If you have multiple condition blocks in the list, you can also sort them by drag and dropping.
 
 ### Condition blocks
 
 At the moment of writing of this documentation, condition editor supports following condition blocks:
 
-* **Quest** condition block, this block allows to check whether player(s) (or the world) has no quests, in-progress quests or completed [quests](./Quetst).
-* **State** condition block, this block allows to compare a [state](./States) of a player or of the world.
-* **Dialogue** condition block, this block allows to check whether a player read [dialogue](./Dialogues).
-* **Faction** condition block, this block allows to check player's relationship with a [faction](./Factions).
-* **Item** condition block, this block allows to check whether a player holds, equips or has an item in the inventory.
-* **World time** condition block, this block allows to check world's time.
-* **Condition** condition block, this block allows to setup nested conditions.
+* **Quest** block, this block allows to check whether player(s) (or the world) has no quests in-progress or completed (i.e. absent), in-progress quests or completed [quests](./Quetst).
+* **State** block, this block allows to compare a [state](./States) of a player or of the world.
+* **Dialogue** block, this block allows to check whether a player read a [dialogue](./Dialogues).
+* **Faction** block, this block allows to check player's relationship with a [faction](./Factions).
+* **Item** block, this block allows to check whether a player holds, equips or has an item in the inventory.
+* **World time** block, this block allows to check world's time.
+* **Condition** block, this block allows to setup nested conditions.
 
 Every condition block has two icon buttons similar to ❗ and 🔀 emojis. ❗ allows you to inverse the result of the block, while 🔀 allows you to mark the block to be combined with previous result using OR instead of AND.
 
