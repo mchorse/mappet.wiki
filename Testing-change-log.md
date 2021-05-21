@@ -39,6 +39,7 @@ You need **to be aware of following changes** when updating from `-dev1` to `-de
 * Added modal pickers to most of the fields to pick quest, dialogue, event, faction, quest chain and crafting table IDs without having to input them manually
 * Added colors and shadows to some context menus
 * Added ability to copy/paste crafting tables, quests, events, dialogues, NPCs, factions and quest chains by right clicking on the ID list on the right
+* Added **Edit in fullscreen...** context menu to some text fields (like Quest's description, Content of reaction and reply nodes, or any other text fields where a lot of text could be edited)
 * Changed layout of NPC editor to be like in McLib
 * Changed trigger layout to be more compact and intuitive
 * Changed scrolling speed in some modals
