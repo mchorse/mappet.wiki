@@ -23,6 +23,7 @@
 * [Conditions](./Conditions)
 * [Expressions](./Expressions)
 * [Mappet dashboard](./Mappet-dashboard)
+* [Mappet target selectors](./Mappet-target-selectors)
 * [Nodes](./Nodes)
 * [States](./States)
 * [Trigger](./Trigger)
