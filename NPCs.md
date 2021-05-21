@@ -8,7 +8,7 @@ NPCs can be managed in [Mappet dashboard](./Mappet-dashboard). The third panel i
 
 Once you pick or create an NPC, you'd see an editor like this:
 
-![NPC editor](https://i.imgur.com/mDe1NQt.png)
+![NPC editor](https://i.imgur.com/KWvaRcZ.png)
 
 There you can edit NPC's states and individual state options. In this editor, you're essentially creating and configuring NPC blueprints for their behavior. 
 
@@ -71,8 +71,7 @@ Here is the breakdown of all options:
     * **On NPC damaged** which gets triggered when an NPC gets hurt.
     * **On NPC death** which gets triggered when an NPC dies.
     * **On NPC tick** which gets triggered every tick when an NPC exists.
-    * **On NPC target** (**not used yet**) which will be used when an NPC targets an entity
-
+    * **On NPC target** (**not used yet**) which will be used when an NPC targets an entity.
 
 ## NPC tool
 
@@ -80,14 +79,14 @@ NPC tool is an item in Mappet's creative item tab which allows to simplify NPC s
 
 ![NPC tool](https://i.imgur.com/QV5SpBn.png)
 
-First, when you grab a brand new tool from the creative tabs, you need to configure the tool by and right clicking while sneaking (holding `Shift` key). A menu like this will appear: 
+First, when you grab a brand new tool from the creative tabs, you need to configure the tool by and right clicking in the air. A menu like this will appear: 
 
 ![NPC tool screen](https://i.imgur.com/3h7vdTe.png)
 
-There you can pick the NPC's ID you want to spawn and its state. Once you picked the ID and state, you can close the menu, and right click on the ground to spawn an NPC by that ID and state. 
+There you can pick the NPC's ID you want to spawn and its state. Once you picked the ID and state, you can close the menu, and can right click on the ground to spawn an NPC by that ID and state. It will spawn an NPC and open immediately individual NPC editor:
 
-Beside that, you can also edit individual NPC's properties just like in the NPC editor:
+![Individual NPC editor](https://i.imgur.com/qIoppFj.png)
 
-![Individual NPC editor](https://i.imgur.com/Ubct0va.png)
+This will let you change all of NPCs properties immediately. If you don't want to immediately edit NPC's property then right click on the ground while sneaking (by holding **Shift**), then an NPC will spawn without opening the individual NPC editor.
 
-Once you'll close the menu, the NPC will get updated.
+You can also always right click on an NPC to edit its properties. Once you finished editing its properties, close the menu, and the NPC will get updated. If you want to remove an NPC in a humane way (without killing with an axe), right click an NPC while sneaking (by holding **Shift**).
