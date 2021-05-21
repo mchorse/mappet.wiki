@@ -27,11 +27,11 @@ But once one of those becomes `false`, for example player stops holding a grass 
 
 ![Marking as OR](https://i.imgur.com/ZOHJIyR.png)
 
-Then the condition will send positive result either if the player will hold a grass block or it's day, and it will read as: if player "Holds a Grass Block" **or** "Is day?" The ❗ allows to invert the result, so if we'll go to "Holds Grass Block" block and enable inversion:
+Then the condition will send a positive result either, if the player will hold a grass block, or it's day. It will read as: if player "Holds a Grass Block" **or** "Is day?" The ❗ allows to invert the result returned by a block, so if we'll go to "Holds Grass Block" block and enable inversion:
 
 ![Marking as NOT](https://i.imgur.com/vUtvBsH.png)
 
-Then the condition will read as: if player not "Holds a Grass Block" **or** "Is day?" So the emitter will emit the redstone signal only if the player doesn't hold a grass block or it's day. If you'll add into this nested condition it will get even more crazier, so what I would recommend is *reading* those blocks and seeing if it makes sense.
+Then the condition will read as: if player **not** "Holds a Grass Block" **or** "Is day?" So the emitter will emit the redstone signal, if the player doesn't hold a grass block, or it's day. If you'll add into this nested conditions, it will get even more crazier. What I would recommend in such situations is *reading* those blocks out loud, and seeing if it makes sense.
 
 ## Editing
 
