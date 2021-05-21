@@ -1,4 +1,5 @@
-[Home](https://github.com/mchorse/mappet/wiki)
+[Home](https://github.com/mchorse/mappet/wiki)  
+[Change log](./Testing-change-log)
 
 ## Basics
 
