@@ -46,7 +46,7 @@ You need **to be aware of following changes** when updating from `-dev1` to `-de
 * Changed trigger layout to be more compact and intuitive
 * Changed scrolling speed in some modals
 * Changed dialogue to allow only reaction with no replies, quests or crafting (user may close the screen with Escape afterwards)
-* Changed NPC tool to:
+* Changed [NPC tool](./NPCs#npc-tool) to:
     * Right click on ground to place NPC from the NPC and state configuration, and edit it immediately
     * Sneak + right click on an NPC to remove NPC
     * Sneak + right click on ground to place NPC from the NPC and state configuration
