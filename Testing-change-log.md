@@ -13,9 +13,9 @@ You need **to be aware of following changes** when updating from `-dev1` to `-de
 
 ## 🥵 New features 
 
-* Added custom objective messages to all quest objectives
-* Added new state objective which allows give an objective when player or global state changes
-* Added support of expression parsing within dialogue reactions and phrases
+* Added [custom objective messages](./Quests#custom-objective-messages) to all quest objectives
+* Added new [state objective](./Quests#state-objective) which allows give an objective when player or global state changes
+* Added [support of expression parsing](./Dialogues#content-expressions) within dialogue reactions and phrases
 * Added condition editor with following condition blocks:
     * **Quest** block, it allows to check for quest on specific player being complete, present or not present.
     * **State** block, it allows to check the value of the state
@@ -24,9 +24,10 @@ You need **to be aware of following changes** when updating from `-dev1` to `-de
     * **Item** block, it allows to check inventory of a player
     * **Condition** block, it allows to nest conditions
     * **World time** block, it allows to check world's time
-* Added a toggle do disallow user closing dialogue until they reach the end
-* Added an option to reaction dialogue nodes to mark reading of the dialogue (writing to states)
+* Added a toggle [to disallow user closing dialogue](./Dialogues#disallowing-player-to-close-the-dialogue) until they reach the end
+* Added an option to reaction dialogue nodes to [mark reading of the dialogue](./Dialogues#dialogue-reading) (writing to states)
 * Added event hotkeys which allow to trigger events when a player presses a key
+* Added [checker](./Checkers) component which is a hybrid between [expressions](./Expressions) and [conditions](./Conditions)
 
 ## 💡 QoL
 
