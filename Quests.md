@@ -1,4 +1,4 @@
-Quests is a mechanism for to make players do something for a reward. You can use this mechanism to either reward player with cool loot, or immerse players into the lore through stories using quest chains.
+Quests is a mechanism for to make players do something for a reward. You can use this mechanism to either reward player with cool loot, or immerse players into the lore through stories using [quest chains](./Quest-chains).
 
 Players can view currently taken quests in the player journal (`J` key by default) screen, quests can be taken and completed either through [dialogues](./Dialogues) and [quest chains](./Quest-chains) and `/mp quest` [subcommands](./Commands#quest-commands).
 
@@ -8,7 +8,7 @@ Quests can be managed in [Mappet dashboard](./Mappet-dashboard). The second pane
 
 Once you pick or create a quest, you'd see an editor like this:
 
-![Quest editor](https://i.imgur.com/D4sDyQ1.png)
+![Quest editor](https://i.imgur.com/Efpyw2N.png)
 
 ### Quest's title and description
 
@@ -17,6 +17,8 @@ Those two are self explanatory, they are quest's title and description. Title al
 They will appear somewhat like this in the dialogue quests view:
 
 ![Quests](https://i.imgur.com/wkDLz7Q.png)
+
+**Note**: for easier editing, you can right click on the description's text field and **Edit in fullscreen...**.
 
 #### Description's formatting
 
@@ -38,8 +40,26 @@ Objectives are the goals that you give to the player that determine what player 
 
 * **Kill objective**, this objective tells player to slay a specific amount of mobs
 * **Collect objective**, this objective tells player to acquire specific item
+* **State objective**, this objective gets marked as complete when a condition met when any [state](./States) are changed
 
 You can add objectives by pressing ➕ icon to the right of the **Objectives** label. After clicking it, a context menu will popup and you'd be able to select the objective you want to add. If you want to remove an objective, you can right click on its area, and pick the ➖ **Remove this objective** context menu item.
+
+#### Custom objective messages
+
+Every objective can have a custom objective message. With this feature you can customize what player sees in the objective window. This could help either to localize the objective message for languages with more complex grammar, make objective more vague (in case you want to puzzle the player), or just customize the objective messages to adapt the language of the quest (for example, instead of "Kill Cockroach (0/10)" you can make it appear as "Exterminate 10 cockroaches").
+
+Kill and collect objectives support replacable variables:
+
+* `${count}`, how many items collected/mobs killed?
+* `${total}`, how many items must be collected/mobs must be killed?
+* `${entity}` (kill objective **only**) display name of the mob that must be killed
+* `${name}` (collect objective **only**) display name of the item that must be collected
+
+For example, for kill objective objective let's say you make a quest called **Exterminate endermite** which makes player kill 15 endermites. Following will be the custom objective message:
+
+```
+Exterminate ${count}/${total} endermites
+```
 
 ### Kill objective
 
@@ -61,6 +81,12 @@ And finally text field under **Matching NBT** label allows to input additional N
 Collect objective have only one field which is an item slot, simply click on the slot, and pick the item. Then player will have to collect this specific item, and as many as it says in the bottom right corner of the item stack.
 
 Keep in mind that if you have custom NBT data on the tag, the player will have to collect exact this item, however the damage (how much item is damaged) of the item doesn't get accounted.
+
+### State objective
+
+State objective uses a [checker](./Checker) to determine whether the objective is completed. It **checks only when a [state](./States) gets updated** for example via `/mp state` [command](./Commands#state-commands).
+
+Technically you can put there any [expression](./Expressions) or [condition](./Conditions) including those that don't depend on the states, but you'd have to constantly update some state global (`~`) state in a redstone clock, for example.
 
 ### Triggers
 
