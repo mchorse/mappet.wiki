@@ -24,7 +24,7 @@
 ## Node-based mechanics
 
 * [Nodes](./Nodes)
-* [Events](./Events)
+* [Events](./Events) - [Event hotkeys](./Event-hotkeys)
 * [Dialogues](./Dialogues)
 * [Quest chains](./Quest-chains)
 
