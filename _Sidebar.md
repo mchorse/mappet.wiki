@@ -1,10 +1,11 @@
 [Home](https://github.com/mchorse/mappet/wiki) - [Change log](./Testing-change-log)
 
-## Basics
+## Blocks and items
 
 * [Emitter block](./Emitter-block)
 * [Trigger block](./Trigger-block)
 * [Region block](./Region-block)
+* [NPC tool](./NPC-tool)
 
 ## Core features
 
