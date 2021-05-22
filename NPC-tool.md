@@ -6,7 +6,7 @@ To acquire an NPC tool, go to Mappet's creative tabs, and grab the NPC tool item
 
 ![NPC tool](https://i.imgur.com/QV5SpBn.png)
 
-## Configuring NPC tool
+## Configuring the NPC tool
 
 When you grabbed a brand new tool from the creative tabs, first, you need to configure the tool by right clicking in the air. A menu like this will appear: 
 
@@ -24,6 +24,6 @@ This will let you change all of NPCs properties immediately. If you don't want t
 
 You can also always right click on an NPC to edit its properties. Once you finished editing its properties, close the menu, and the NPC will get updated. 
 
-## Removing NPC
+## Removing NPCs
 
 If you want to remove an NPC in a humane way (without killing with an axe), right click an NPC while sneaking (by holding **Shift**).
