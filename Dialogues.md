@@ -15,8 +15,8 @@ Dialogue node system supports following types of nodes:
 * **All** event nodes (for exception of **Timer node**)
 * **Reply** node allows to provide dialogue reply options that player can pick from
 * **Reaction** node allows to provide dialogue reaction to whomever you have dialogue with
-* **Crafting** node allows to provide crafting table that will be offered to the player to trade
-* **Quest** node allows to provide quests that will be offered to the player to take or complete
+* **Crafting** node allows to provide [crafting table](./Crafting-tables) that will be offered to the player to trade
+* **Quest chain** node allows to provide quests (using [quest chains](./Quest-chains)) that will be offered to the player to take or complete
 
 #### Disallowing player to close the dialogue
 
@@ -54,9 +54,13 @@ Both of these states you can check either by using `dialogue_read("dialogues.DIA
 
 Crafting node offers crafting table to the player within the dialogue by given ID under **Crafting table** label. 
 
-### Quest node
+### Quest chain node
 
-Quest node offers quest(s) to the player based on the quest chain by given ID under **Quest chain** label. Keep in mind that the dialogue will display the quests only that ones that match the quest giver/receiver properties within the quest chain. See [quest chains](./Quest-chains#quest-node) page for more info.
+Quest chain node offers quest(s) to the player based on the quest chain by given ID (you can pick it by clicking **Pick quest chain...** button).
+
+Subject text field allows you to specify an ID that should match in the quest chain the **Quest provider** and **Quest receiver** fields. Same as in Reaction and Reply nodes, **Subject** text field supports [expressions](./Dialogues#content-expressions) meaning you can pass custom subject value provided through `/mp dialogue open`'s `[data]` [argument](./Commands#mp-dialogue-open-target-id-data).
+
+See [quest chains](./Quest-chains#quest-node) page for more information.
 
 ## Hierarchy
 
