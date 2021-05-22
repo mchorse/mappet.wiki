@@ -32,3 +32,16 @@ In both cases those chains will certainly will work, however, the left chain is 
 * The right chain reads as: complete `easy`, then `example`, and then `quest`, **HOWEVER** instead it actually going to work like `quest`, then `example` and finally `easy`!
 
 So when tying these quest nodes, make sure to select **first the bottom node**, and then the top node, and tie only after you selected in that order.
+
+## Mechanics
+
+This is how quest chains work: when a dialogue reaches a quest chain node, it starts at every quest node that doesn't have parent nodes (that lack top connection on top) in the picked quest chain. Kind of like this:
+
+![Quest chain start](https://i.imgur.com/7OzRi4s.png)
+
+Then for every node in the chain, quest chain checks:
+
+1. If player haven't completed the quest, then it will check whether the **Quest provider** matches the given subject in the dialogue's quest chain node, and if it matches, then it shows the quest to the player and stops execution down the chain.
+2. If player have the quest in-progress, then it will check whether the **Quest provider** matches the given subject in the dialogue's quest chain node, and if it matches, then it will simply show the details of the quest.
+3. If player completed the quest but hadn't handed it in, then it will check whether the **Quest receiver** matches the given subject in the dialogue's quest chain node, and if it matches, then it will offer the player to finish.
+4. If player completed the quest (this is done by checking player's [states](./States)), it will continue the execution down the chain until it finds a quest that it can offer to the player.
