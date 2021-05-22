@@ -1,6 +1,6 @@
-States is a mechanism that allows to store numerical values either globally or from a player using either [expressions](./Expressions) or `/mp state` [commands](./Commands#state-commands).
+States is a mechanism that allows to store numerical values either globally or per every player. States can be used in [expressions](./Expressions), and managed by `/mp state` [commands](./Commands#state-commands).
 
-It's a really powerful tool that you can use arbitrarily to drive story progression of the adventure map. 
+It's a really powerful tool that you can use arbitrarily to drive story progression of your adventure map. 
 
 Server states are always denoted by `~`, and individual player states can be accessed either through player target selectors like `@r` or using player's username/UUID.
 
