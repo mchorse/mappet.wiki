@@ -72,21 +72,3 @@ Here is the breakdown of all options:
     * **On NPC death** which gets triggered when an NPC dies.
     * **On NPC tick** which gets triggered every tick when an NPC exists.
     * **On NPC target** (**not used yet**) which will be used when an NPC targets an entity.
-
-## NPC tool
-
-NPC tool is an item in Mappet's creative item tab which allows to simplify NPC spawning and editing.
-
-![NPC tool](https://i.imgur.com/QV5SpBn.png)
-
-First, when you grab a brand new tool from the creative tabs, you need to configure the tool by and right clicking in the air. A menu like this will appear: 
-
-![NPC tool screen](https://i.imgur.com/3h7vdTe.png)
-
-There you can pick the NPC's ID you want to spawn and its state. Once you picked the ID and state, you can close the menu, and can right click on the ground to spawn an NPC by that ID and state. It will spawn an NPC and open immediately individual NPC editor:
-
-![Individual NPC editor](https://i.imgur.com/qIoppFj.png)
-
-This will let you change all of NPCs properties immediately. If you don't want to immediately edit NPC's property then right click on the ground while sneaking (by holding **Shift**), then an NPC will spawn without opening the individual NPC editor.
-
-You can also always right click on an NPC to edit its properties. Once you finished editing its properties, close the menu, and the NPC will get updated. If you want to remove an NPC in a humane way (without killing with an axe), right click an NPC while sneaking (by holding **Shift**).
