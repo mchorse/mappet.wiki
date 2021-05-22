@@ -1,6 +1,6 @@
 NPCs are Mappet entities that can be used for plethora of things. They can be traders, conversers, quest providers, companions, foes, bosses and etc. You can do so many things with them it's impossible to list all uses. NPCs utilize morphs which grants you freedom of being able to make them look like whatever you want them to look like.
 
-NPCs can be spawned by `/mp npc summon` command, or by using the NPC tool, and edited using `/mp npc` [commands](https://github.com/mchorse/mappet/wiki/Commands#mp-npc-state-target-state) or using NPC tool.
+NPCs can be spawned by `/mp npc summon` command, or by using the NPC tool, and edited using `/mp npc` [commands](https://github.com/mchorse/mappet/wiki/Commands#mp-npc-state-target-state) or using [NPC tool](./NPC-tool).
 
 NPCs can be managed in [Mappet dashboard](./Mappet-dashboard). The third panel in the left sidebar opens NPC editor.
 
