@@ -1,4 +1,4 @@
-Crafting table is a mechanism that allows to exchange items between player and virtual vendor. You can use this mechanism to add RPG element of creating powerful gear and weapons out of some junk was dropped by enemies. 
+Crafting table is a mechanism that allows to exchange items between a player and a virtual vendor. You can use this mechanism to add RPG element of creating powerful gear and weapons out of some junk that was dropped by mobs. 
 
 Crafting table consist out of crafting recipes which describe the trading, i.e. input items get traded to output items.
 
@@ -8,7 +8,7 @@ Crafting tables can be managed in [Mappet dashboard](./Mappet-dashboard). The fi
 
 Once you pick or create a crafting table, you'd see an editor like this:
 
-![Crafting table editor](https://i.imgur.com/sTCe9mj.png)
+![Crafting table editor](https://i.imgur.com/MlxtTHM.png)
 
 ### Crafting table's title
 
@@ -36,9 +36,9 @@ If ingredients aren't present, or they are of insufficient count, then player wo
 
 In both modules, you can click on the ➕ icon to add an item stack slot. There you can pick the item stack from your inventory. If you want to remove the item stack from either ingredients or result, simply right click on the stack, and click on ➖ **Remove item** item.
 
-### Expression condition
+### Condition
 
-In expression condition you can type in an [expression](./Expressions) that allows you to hide the crafting recipe from the crafting recipe list.
+In condition allows you to setup [an expression or a condition](./Checker) that allows you to hide the crafting recipe from the crafting recipe list. When left untouched, the recipe will always be visible.
 
 ### Crafting hotkey
 
