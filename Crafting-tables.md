@@ -36,9 +36,9 @@ If ingredients aren't present, or they are of insufficient count, then player wo
 
 In both modules, you can click on the ➕ icon to add an item stack slot. There you can pick the item stack from your inventory. If you want to remove the item stack from either ingredients or result, simply right click on the stack, and click on ➖ **Remove item** item.
 
-### Condition
+### Visible
 
-In condition allows you to setup [an expression or a condition](./Checker) that allows you to hide the crafting recipe from the crafting recipe list. When left untouched, the recipe will always be visible.
+Visible field allows you to setup [an expression or a condition](./Checker) that allows you to hide the crafting recipe from the crafting recipe list. When left untouched, the recipe will always be visible.
 
 ### Crafting hotkey
 
