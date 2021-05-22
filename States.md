@@ -1,4 +1,4 @@
-States is a mechanism that allows to store numerical values either globally or per every player. States can be used in [expressions](./Expressions), and managed by `/mp state` [commands](./Commands#state-commands).
+States is a mechanism that allows to store numerical values either globally or per every player. States can be used in [expressions](./Expressions) and managed by `/mp state` [commands](./Commands#state-commands).
 
 It's a really powerful tool that you can use arbitrarily to drive story progression of your adventure map. 
 
