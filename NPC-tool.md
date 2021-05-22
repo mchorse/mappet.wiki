@@ -1,6 +1,6 @@
 NPC tool is a Mappet item which allows to simplify [NPC](./NPCs) spawning and editing.
 
-## Getting NPC tool
+## Getting an NPC tool
 
 To acquire an NPC tool, go to Mappet's creative tabs, and grab the NPC tool item.
 
