@@ -8,7 +8,7 @@ Crafting tables can be managed in [Mappet dashboard](./Mappet-dashboard). The fi
 
 Once you pick or create a crafting table, you'd see an editor like this:
 
-![Crafting table editor](https://i.imgur.com/MlxtTHM.png)
+![Crafting table editor](https://i.imgur.com/wcqSysd.png)
 
 ### Crafting table's title
 
