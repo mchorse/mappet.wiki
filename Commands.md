@@ -32,9 +32,10 @@ Subtracts some value from `<id>` state.
 
 `/mp dialogue` command provides subcommand to work with [dialogues](./Dialogues).
 
-### `/mp dialogue open <target> <id> [subject_id]`
+### `/mp dialogue open <target> <id> [data]`
 
-Opens a dialogue by given `<id>` for player(s) found by `<target>` selector. `[subject_id]` allows to change the subject's ID which is used by quest chains to give and receive quests.
+Opens a dialogue by given `<id>` for player(s) found by `<target>` selector. `[data]` allows pass extra data to dialogue's context which can be used in 
+`${...}` [parsed expressions](./Dialogues#content-expressions).
 
 ## Crafting commands
 
