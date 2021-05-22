@@ -1,6 +1,6 @@
 NPCs are Mappet entities that can be used for plethora of things. They can be traders, conversers, quest providers, companions, foes, bosses and etc. You can do so many things with them it's impossible to list all uses. NPCs utilize morphs which grants you freedom of being able to make them look like whatever you want them to look like.
 
-NPCs can be spawned by `/mp npc summon` command, or by using the NPC tool, and edited using `/mp npc` [commands](https://github.com/mchorse/mappet/wiki/Commands#mp-npc-state-target-state) or using [NPC tool](./NPC-tool).
+NPCs can be spawned by `/mp npc summon` command, or by using the [NPC tool](./NPC-tool), and edited using `/mp npc` [commands](https://github.com/mchorse/mappet/wiki/Commands#mp-npc-state-target-state) or using [NPC tool](./NPC-tool).
 
 NPCs can be managed in [Mappet dashboard](./Mappet-dashboard). The third panel in the left sidebar opens NPC editor.
 
@@ -66,7 +66,7 @@ Here is the breakdown of all options:
 * **Look around** whether NPC will be looking around in the idle state
 * **Wander** whether NPC will randomly wander around
 * And finally there you have lots of [triggers](./Trigger) for:
-    * **On NPC initialization** which gets triggered upon NPCs summoning via a command or NPC tool.
+    * **On NPC initialization** which gets triggered upon NPCs summoning via a command or [NPC tool](./NPC-tool).
     * **On NPC interaction** which gets triggered upon player right clicking the NPC.
     * **On NPC damaged** which gets triggered when an NPC gets hurt.
     * **On NPC death** which gets triggered when an NPC dies.
