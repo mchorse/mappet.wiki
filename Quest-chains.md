@@ -6,7 +6,7 @@ Quest chains can be managed in [Mappet dashboard](./Mappet-dashboard). The last 
 
 Once you pick or create a quest chain, you'd see an editor like this:
 
-![Quest chain editor](https://i.imgur.com/xaR0gwu.png)
+![Quest chain editor](https://i.imgur.com/1ANnXCV.png)
 
 It works just like the node editor for dialogue and nodes, however, it provides only a single type of node in its system, and it's the quest node.
 
