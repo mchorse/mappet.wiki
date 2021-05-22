@@ -2,10 +2,10 @@
 
 ## Blocks and items
 
+* [NPC tool](./NPC-tool)
 * [Emitter block](./Emitter-block)
 * [Trigger block](./Trigger-block)
 * [Region block](./Region-block)
-* [NPC tool](./NPC-tool)
 
 ## Core features
 
