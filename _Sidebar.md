@@ -7,24 +7,30 @@
 * [Trigger block](./Trigger-block)
 * [Region block](./Region-block)
 
-## Core features
+## Core mechanics
 
+* [States](./States)
+* [Conditions](./Conditions)
+* [Expressions](./Expressions)
+
+## Gameplay mechanics
+
+* [Mappet dashboard](./Mappet-dashboard)
 * [Crafting tables](./Crafting-tables)
 * [Quests](./Quests)
-* [Events](./Events)
-* [Dialogues](./Dialogues)
-* [Quest chains](./Quest-chains)
 * [NPCs](./NPCs)
 * [Factions](./Factions)
 
+## Node-based mechanics
+
+* [Nodes](./Nodes)
+* [Events](./Events)
+* [Dialogues](./Dialogues)
+* [Quest chains](./Quest-chains)
+
 ## Miscellaneous
 
-* [Checker](./Checker)
 * [Commands](./Commands)
-* [Conditions](./Conditions)
-* [Expressions](./Expressions)
-* [Mappet dashboard](./Mappet-dashboard)
-* [Mappet target selectors](./Mappet-target-selectors)
-* [Nodes](./Nodes)
-* [States](./States)
+* [Checker](./Checker)
 * [Trigger](./Trigger)
+* [Mappet target selectors](./Mappet-target-selectors)
