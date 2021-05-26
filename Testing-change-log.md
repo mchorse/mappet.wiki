@@ -51,6 +51,7 @@ You need **to be aware of following changes** when updating from `-dev1` to `-de
     * Right click on ground to place NPC from the NPC and state configuration, and edit it immediately
     * Sneak + right click on an NPC to remove NPC
     * Sneak + right click on ground to place NPC from the NPC and state configuration
+* Improved multiplayer editing (locking editing of specific data when another player edits it)
 * Moved NPC ID, unique (still not used) and path finding distance properties to NPC state
 * Moved NPC states editing to a separate modal
 
