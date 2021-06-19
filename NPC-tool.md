@@ -2,13 +2,13 @@ NPC tool is a Mappet item which allows to spawn, edit and remove [NPCs](./NPCs).
 
 ## Getting an NPC tool
 
-To acquire an NPC tool, go to Mappet's creative tabs, and grab the NPC tool item. After that you can use to spawn blank NPCs which you can configure to your liking.
+To acquire an NPC tool, go to Mappet's creative tabs, and grab the NPC tool item. After that you can use it to spawn blank NPCs on the ground, which you can configure them to your liking.
 
 ![NPC tool](https://i.imgur.com/QV5SpBn.png)
 
 ## Configuring the NPC tool
 
-If you want to use NPCs configured in Mappet's dashboards, you can configure the tool by right clicking in the air. A menu like this will appear: 
+If you want to use [NPCs](./NPCs) configured in Mappet's dashboards, you can configure the tool by right clicking in the air. A menu like this will appear: 
 
 ![NPC tool screen](https://i.imgur.com/3h7vdTe.png)
 
