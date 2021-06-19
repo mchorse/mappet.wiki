@@ -34,3 +34,4 @@
 * [Checker](./Checker)
 * [Trigger](./Trigger)
 * [Mappet target selectors](./Mappet-target-selectors)
+* [Mappet sound events](./Mappet-sound-events)
