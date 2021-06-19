@@ -2,15 +2,15 @@ Mappet provides a lot of commands to work with its features. This page lists all
 
 ## State commands
 
-`/mp state` command provides subcommands that allows to modify [states](./States). `<target>` can be either a target selector that points out to a  unique player (it could also be a username or UUID), or `~` which stand for server's global states.
+`/mp state` command provides subcommands that allows to modify [states](./States). `<target>` can be either a target selector that points out to a  unique player or an [NPC](./NPCs) (it could also be a player username or entity UUID), or `~`, which stands for server's global states.
 
-### `/mp state add <target> <id> <expression>`
+### `/mp state add <target> <id> <number>`
 
-Adds some value to `<id>` state.
+Adds some numerical value to `<id>` state.
 
-### `/mp state clear <target> <id>`
+### `/mp state clear <target> [id]`
 
-Removes the `<id>` state from the system.
+Removes the `<id>` state from `<target>`'s states. If `[id]` was omitted (not provided) then all states will be removed.
 
 ### `/mp state if <target> <id> <expression>`
 
@@ -18,15 +18,18 @@ Checks whether `<id>` state is equal to `<expression>`, if it's not then command
 
 ### `/mp state print <target>`
 
-Outputs into the chat all the states that `<target>` stores.
+Outputs into the chat all the states that `<target>` has. The type of every state will also be printed:
 
-### `/mp state set <target> <id> <expression>`
+*  `(n)` is for number
+* `(s)` is for string.
 
-Sets the exact value to `<id>` state.
+### `/mp state set <target> <id> <value>`
 
-### `/mp state sub <target> <id> <expression>`
+Sets the exact `<value>` to `<id>` state. It can be either numerical, or a string (including consequent spaces).
 
-Subtracts some value from `<id>` state.
+### `/mp state sub <target> <id> <number>`
+
+Subtracts some numerical value from `<id>` state.
 
 ## Dialogue commands
 
