@@ -16,8 +16,8 @@ List below of **possibly** breaking changes:
 * Added sound event option to Reaction nodes, so a sound event will be played when the player opens a dialogue or advances to the next reaction
 * Added `mpe` [target selector](./Mappet-target-selectors#mpe-selector) that allows to use very primitive math expressions to target entities with specific states
 * Added basic scripting API and script editor
-* Added Write state options to region block
-* Added support of multiple shapes to region block
+* Added [Write state options](./Region-block#write-state) to region block
+* Added support of multiple [shapes](./Region-block#shapes) to region block
 * Added [states](./States) to NPCs
 * Added entity condition block with multiple options to check against
 * Added `Is true`, `Is false` and expression comparison modes
