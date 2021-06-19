@@ -38,7 +38,7 @@ List below of **possibly** breaking changes:
 
 ## 💡 QoL
 
-* Added Player and NPC target selectors
+* Added Player and NPC target selectors in condition blocks
 * Added `subject_name`, `object_name` `player`, `player_name`, `npc` and `npc_name` variables
 * Added Instant option to quests
 * Added NPC peaceful damage option
@@ -46,7 +46,7 @@ List below of **possibly** breaking changes:
 * Added update frequency option to emitter and region blocks
 * Added rename, copy and paste context menu items to states overlay panel
 * Added crafting recipe hotkeys to F9 keybind list
-* Added option argument `dimension_id` to world expression functions
+* Added option argument `dimension_id` to [world expression functions](./Expressions#world-functions)
 * Added an ability to store strings in [states](./States)
 * Changed `/mp quest decline` tab competition to show only player's available quest list (instead of global list)
 * Changed region blocks to throw back players who try to enter non passable region block (instead of teleporting)
