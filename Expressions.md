@@ -53,7 +53,7 @@ Beside that, expressions support special features that allow to connect it with 
 
 ### World functions
 
-Note: `[dimension_id]` argument is an **optional** argument in case you're using these expressions where world wasn't provided (like on server start global trigger). `0` is overworld, `-1` is nether and `1` is the end.
+**Note**: `[dimension_id]` argument is an **optional** argument in case you're using these expressions where world wasn't provided (like on server start global trigger). `0` is overworld, `-1` is nether and `1` is the end.
 
 |Name and arguments|Return value|
 | ---------------- | ---------- |
