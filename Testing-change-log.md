@@ -30,7 +30,7 @@ List below of **possibly** breaking changes:
     * On player log in, when player logs in on the server (or opens the world)
     * On player left click, when player left clicks in the air
     * On player right click, when player right clicks in the air
-* Added delay to trigger blocks
+* Added [delay](./Trigger#delay) to trigger blocks
 * Added Event, Dialogue and Script nodes to [events](./Events) and [dialogues](./Dialogues)
 * Added allow retake, auto accept and condition options quest nodes
 * Added an ability to cancel default behavior of triggers from events and scripts
