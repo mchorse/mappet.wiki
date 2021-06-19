@@ -53,11 +53,13 @@ Beside that, expressions support special features that allow to connect it with 
 
 ### World functions
 
+Note: `[dimension_id]` argument is an **optional** argument in case you're using these expressions where world wasn't provided (like on server start global trigger). `0` is overworld, `-1` is nether and `1` is the end.
+
 |Name and arguments|Return value|
 | ---------------- | ---------- |
-|`world_time()`|Returns world time (i.e. the one that actually is day/night), whether `1000` is `day` and `13000` is `night`.|
-|`world_total_time()`|Returns total world time since the beginning of world's initialization.|
-|`world_is_night()`|Returns boolean whether it's night time (12000 - 24000).|
-|`world_is_day()`|Returns boolean whether it's day time (0 - 12000).|
+|`world_time([dimension_id])`|Returns world time (i.e. the one that actually is day/night), whether `1000` is `day` and `13000` is `night`.|
+|`world_total_time([dimension_id])`|Returns total world time since the beginning of world's initialization.|
+|`world_is_night([dimension_id])`|Returns boolean whether it's night time (12000 - 24000).|
+|`world_is_day([dimension_id])`|Returns boolean whether it's day time (0 - 12000).|
 
 **Note**: boolean is either `1` (true) or `0` (false).
