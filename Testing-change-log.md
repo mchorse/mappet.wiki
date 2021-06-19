@@ -20,7 +20,7 @@ List below of **possibly** breaking changes:
 * Added support of multiple [shapes](./Region-block#shapes) to region block
 * Added [states](./States) to NPCs
 * Added entity condition block with multiple options to check against
-* Added `Is true`, `Is false` and expression comparison modes
+* Added `Is true`, `Is false` and [expression](./Conditions#expression-comparison) comparison modes
 * Added global triggers and server settings dashboard panel
     * On chat message, when player sends a message in the chat (not command though)
     * On block break, when player breaks a block
@@ -43,7 +43,7 @@ List below of **possibly** breaking changes:
 * Added Instant option to quests
 * Added NPC peaceful damage option
 * Added an ability to [spawn NPCs with an NPC tool without selecting a template](./NPC-tool#getting-an-npc-tool)
-* Added update frequency option to emitter and region blocks
+* Added update frequency option to [emitter](./Emitter-block#update-frequency) and [region](./Region-block#update-frequency) blocks
 * Added rename, copy and paste context menu items to states overlay panel
 * Added crafting recipe hotkeys to F9 keybind list
 * Added option argument `dimension_id` to [world expression functions](./Expressions#world-functions)
