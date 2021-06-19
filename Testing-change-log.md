@@ -61,7 +61,7 @@ List below of **possibly** breaking changes:
 * Fixed debug rendering of emitter and region blocks flickering
 * Fixed name tag items not working with NPCs
 * Fixed morph picker not responding when opened in multiple places
-* Fixed expressions couldn't use non latin characters for strings
+* Fixed expressions couldn't use non-latin characters for strings
 
 # `-dev1` to `-dev2`
 
