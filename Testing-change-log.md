@@ -42,7 +42,7 @@ List below of **possibly** breaking changes:
 * Added `subject_name`, `object_name` `player`, `player_name`, `npc` and `npc_name` variables
 * Added Instant option to quests
 * Added NPC peaceful damage option
-* Added an ability to spawn NPCs with an NPC tool without selecting a template
+* Added an ability to [spawn NPCs with an NPC tool without selecting a template](./NPC-tool#getting-an-npc-tool)
 * Added update frequency option to emitter and region blocks
 * Added rename, copy and paste context menu items to states overlay panel
 * Added crafting recipe hotkeys to F9 keybind list
