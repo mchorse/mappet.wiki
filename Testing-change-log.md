@@ -2,6 +2,67 @@ This document covers technical changes made to Mappet over testing periods so th
 
 When updating, **make sure to back up your worlds**!
 
+# `-dev2` to `-dev3`
+
+## 🔨 Breaking changes
+
+List below of **possibly** breaking changes:
+
+* [Triggers](./Trigger) were refactored to use block based design (like [conditions](./Conditions)) which possibly could break any configuration of existing triggers, there is backward compatibility code, but I can't guarantee it will work 100% of the time
+
+## 🥵 New features 
+
+* Added an ability to import `.ogg` sounds by placing them into `config/mappet/sounds/`, they will be available after resource pack reloading (i.e. `F3 + T`) as sound events `mp.sounds:...`
+* Added sound event option to Reaction nodes, so a sound event will be played when the player opens a dialogue or advances to the next reaction
+* Added `mpe` selector that allows to use very primitive [expressions](./Expressions) to target entities with specific states, for example `@e[mpe=test < 100]` will find all the entities (players or NPCs) that have state `test` less than `100`
+* Added basic scripting API and script editor
+* Added Write state options to region block
+* Added support of multiple shapes to region block
+* Added [states](./States) to NPCs
+* Added entity condition block with multiple options to check against
+* Added `Is true`, `Is false` and expression comparison modes
+* Added global triggers and server settings dashboard panel
+    * On chat message, when player sends a message in the chat (not command though)
+    * On block break, when player breaks a block
+    * On block place, when player places a block
+    * On server load, when server gets loaded
+    * On server tick, when server updates logic
+    * On player log in, when player logs in on the server (or opens the world)
+    * On player left click, when player left clicks in the air
+    * On player right click, when player right clicks in the air
+* Added delay to trigger blocks
+* Added Event, Dialogue and Script nodes to [events](./Events) and [dialogues](./Dialogues)
+* Added allow retake, auto accept and condition options quest nodes
+* Added an ability to cancel default behavior of triggers from events and scripts
+* Changed [trigger](./Trigger) to block based design (same as condition editor)
+
+## 💡 QoL
+
+* Added Player and NPC target selectors
+* Added `subject_name`, `object_name` `player`, `player_name`, `npc` and `npc_name` variables
+* Added Instant option to quests
+* Added NPC peaceful damage option
+* Added an ability to spawn NPCs with an NPC tool without selecting a template
+* Added update frequency option to emitter and region blocks
+* Added rename, copy and paste context menu items to states overlay panel
+* Added crafting recipe hotkeys to F9 keybind list
+* Added option argument `dimension_id` to world expression functions
+* Added an ability to store strings in [states](./States)
+* Changed `/mp quest decline` tab competition to show only player's available quest list (instead of global list)
+* Changed region blocks to throw back players who try to enter non passable region block (instead of teleporting)
+* Moved event hot keys to server settings panel
+
+## 🩹 Fixes
+
+* Fixed target selectors within not working in region blocks relative to their block position
+* Fixed first condition block's inverse option didn't work
+* Fixed leash not rendering on NPCs
+* Fixed command and scripting compatibility with server plugin APIs (at least Mohist)
+* Fixed debug rendering of emitter and region blocks flickering
+* Fixed name tag items not working with NPCs
+* Fixed morph picker not responding when opened in multiple places
+* Fixed expressions couldn't use non latin characters for strings
+
 # `-dev1` to `-dev2`
 
 ## 🔨 Breaking changes
