@@ -55,6 +55,7 @@ At the moment of writing of this documentation, condition editor supports follow
 * **Faction** block, this block allows to check player's relationship with a [faction](./Factions).
 * **Item** block, this block allows to check whether a player holds, equips or has an item in the inventory.
 * **World time** block, this block allows to check world's time.
+* **Entity** block, this block allows to compare entity's property.
 * **Condition** block, this block allows to setup nested conditions.
 
 Every condition block has two icon buttons similar to ❗ and 🔀 emojis. ❗ allows you to inverse the result of the block, while 🔀 allows you to mark the block to be combined with previous result using OR instead of AND.
@@ -124,3 +125,17 @@ In some condition block editors, there is Comparison module which allows setup c
 * `found == target` (`==`), true if `found` equals to `target`
 * `found >= target` (`>=`), true if `found` is greater than or equals to `target`
 * `found >  target` (`>`), true if `found` is greater than `target`
+* `Is true`, true if `found` is not `0`
+* `Is false`, true if `found` is `0`
+
+### Expression comparison
+
+Expression comparison mode allows you to input custom [math expression](https://github.com/mchorse/aperture/wiki/Math-Expressions) that should evaluate to any non-zero value for `true`. `x` and/or `value` variables can be used to compare the value given from a condition block for comparison.
+
+For example, let's say you want to check whether player looks at the horizon. This can be easily checked by adding an Entity condition block, pick the property **X head rotation (pitch)**, configure the target, switch to Expression comparison mode, and input `x < 7 && x > -7` (assuming that 14 degrees is enough to consider looking at the horizon). 
+
+![Looking at horizon condition](https://i.imgur.com/fHKwD1b.png)
+
+Once the condition is setup, if I'll look at the horizon (or anywhere in between `-7` and `7` degrees vertically), the emitter block will emit the redstone signal. If I'll look below `-7` or above `7`, the emitter block will stop emitting the redstone signal.
+
+![Redstone signal emission](https://i.imgur.com/RPvfI06.png)
