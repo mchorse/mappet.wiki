@@ -12,7 +12,7 @@ List below of **possibly** breaking changes:
 
 ## 🥵 New features 
 
-* Added an ability to import `.ogg` sounds by placing them into `config/mappet/sounds/`, they will be available after resource pack reloading (i.e. `F3 + T`) as sound events `mp.sounds:...`
+* [Added an ability to import](./Mappet-sound-events) `.ogg` sounds by placing them into `config/mappet/sounds/`, they will be available after resource pack reloading (i.e. `F3 + T`) as sound events `mp.sounds:...`
 * Added sound event option to Reaction nodes, so a sound event will be played when the player opens a dialogue or advances to the next reaction
 * Added `mpe` selector that allows to use very primitive [expressions](./Expressions) to target entities with specific states, for example `@e[mpe=test < 100]` will find all the entities (players or NPCs) that have state `test` less than `100`
 * Added basic scripting API and script editor
