@@ -84,13 +84,13 @@ There are no restriction to the hierarchy, or how the nodes should be arranged i
 When events (or [dialogues](./Dialogues)) get triggered from somewhere some data gets passed into the event. There are some variables that get into the context which are:
 
 * `subject` is the initiator of the event, for example, it's player on whom upon event was triggered via `/mp event trigger`.
-* `subject_name` is subject's name, for players it would be their username
+* `subject_name` is subject's name, for players it would be their username.
 * `object` is an additional entity that was triggered with an event, for example in case with **On NPC interact trigger** the NPC which got right clicked is `subject` and `object` is the player that right clicked that NPC.
-* `object_name` is object's name, for players it would be their username
-* `player`, is the UUID of the first player, either `subject` or `object`, if no player found it will be empty string
-* `player_name`, is the username of the first player, either `subject_name` or `object_name`, if no player found it will be empty string
-* `npc`, is the UUID of the first NPC, either `subject` or `object`, if no NPC found it will be empty string
-* `npc_name`, is the display name of the first NPC, either `subject_name` or `object_name`, if no NPC found it will be empty string
+* `object_name` is object's name, for players it would be their username.
+* `player`, is the UUID of the first player, either `subject` or `object`, if no player found, it will be an empty string.
+* `player_name`, is the username of the first player, either `subject_name` or `object_name`, if no player found, it will be an empty string.
+* `npc`, is the UUID of the first NPC, either `subject` or `object`, if no NPC found, it will be an empty string.
+* `npc_name`, is the display name of the first NPC, either `subject_name` or `object_name`, if no NPC found, it will be an empty string.
 
 `subject` and `object` are UUID strings that can be used in commands or [expressions](./Expressions). Target buttons within [condition blocks](./Conditions) in **Subject** and **Object** states can be used in the same way.
 
