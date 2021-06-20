@@ -21,7 +21,7 @@ List below of **possibly** breaking changes:
 * Added [states](./States) to NPCs
 * Added [entity condition block](./Conditions#entity-block) with multiple options to check against
 * Added `Is true`, `Is false` and [expression](./Conditions#expression-comparison) comparison modes
-* Added global triggers and server settings dashboard panel
+* Added global triggers and [server settings](./Server-settings) dashboard panel
     * On chat message, when player sends a message in the chat (not command though)
     * On block break, when player breaks a block
     * On block place, when player places a block
