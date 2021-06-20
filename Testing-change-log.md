@@ -50,7 +50,7 @@ List below of **possibly** breaking changes:
 * Added an ability to store strings in [states](./States)
 * Changed `/mp quest decline` tab competition to show only player's available quest list (instead of global list)
 * Changed region blocks to throw back players who try to enter non passable region block (instead of teleporting)
-* Moved event hot keys to server settings panel
+* Moved event hotkeys to [server settings](./Server-settings) and renamed them to **trigger hotkeys**
 
 ## 🩹 Fixes
 
