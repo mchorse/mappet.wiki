@@ -39,7 +39,7 @@ List below of **possibly** breaking changes:
 ## 💡 QoL
 
 * Added Player and NPC [target selectors](./Conditions#targeting) in condition blocks
-* Added `subject_name`, `object_name` `player`, `player_name`, `npc` and `npc_name` variables
+* Added `subject_name`, `object_name` `player`, `player_name`, `npc` and `npc_name` [variables](./Events#event-context)
 * Added [Instant option](./Quests#instant) to quests
 * Added NPC peaceful damage option
 * Added an ability to [spawn NPCs with an NPC tool without selecting a template](./NPC-tool#getting-an-npc-tool)
