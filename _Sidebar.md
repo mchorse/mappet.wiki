@@ -28,6 +28,10 @@
 * [Dialogues](./Dialogues)
 * [Quest chains](./Quest-chains)
 
+## Advanced mechanics
+
+* [Scripts](./Scripts)
+
 ## Miscellaneous
 
 * [Commands](./Commands)
