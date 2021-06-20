@@ -19,7 +19,7 @@ List below of **possibly** breaking changes:
 * Added [Write state options](./Region-block#write-state) to region block
 * Added support of multiple [shapes](./Region-block#shapes) to region block
 * Added [states](./States) to NPCs
-* Added entity condition block with multiple options to check against
+* Added [entity condition block](./Conditions#entity-block) with multiple options to check against
 * Added `Is true`, `Is false` and [expression](./Conditions#expression-comparison) comparison modes
 * Added global triggers and server settings dashboard panel
     * On chat message, when player sends a message in the chat (not command though)
@@ -38,7 +38,7 @@ List below of **possibly** breaking changes:
 
 ## 💡 QoL
 
-* Added Player and NPC target selectors in condition blocks
+* Added Player and NPC [target selectors](./Conditions#targeting) in condition blocks
 * Added `subject_name`, `object_name` `player`, `player_name`, `npc` and `npc_name` variables
 * Added Instant option to quests
 * Added NPC peaceful damage option
