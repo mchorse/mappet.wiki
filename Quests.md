@@ -8,7 +8,7 @@ Quests can be managed in [Mappet dashboard](./Mappet-dashboard). The second pane
 
 Once you pick or create a quest, you'd see an editor like this:
 
-![Quest editor](https://i.imgur.com/Efpyw2N.png)
+![Quest editor](https://i.imgur.com/F8PgonL.png)
 
 ### Quest's title and description
 
@@ -33,6 +33,10 @@ You can also use `[` as a substitute to `§` (section) symbol to do color format
 Cancelable toggle determines whether quest can be declined by the player in the player journal. If the quest is not cancelable, then the decline button will be unclickable:
 
 ![Decline button is grayed out](https://i.imgur.com/mcmf7Mi.png)
+
+### Instant
+
+Instant toggle determines whether the quest will be immediately completed, once all the goals were met without having to complete it manually in the [dialogue](./Dialogues).
 
 ### Objectives
 
