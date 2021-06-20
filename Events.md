@@ -16,6 +16,10 @@ Event system supports following types of nodes:
 * **Condition** node allows to check an [expression](./Expressions), and depending on the evaluated result of the expression direct the flow
 * **Switch** node allows to direct the execution flow depending on the output of the given [expression](./Expressions)
 * **Timer** node allows to delay the execution
+* **Event** node allows to trigger an event with current context's data (and optionally pass extra data)
+* **Dialogue** node allows to open a [dialogue](./Dialogues) to the current event's first player (and optionally pass extra data)
+* **Script** node allows to execute a [script's](./Scripts) function with current context's data (and optionally pass extra data)
+* **Cancel** node allows to cancel trigger's execution
 
 ### Command node
 
@@ -51,16 +55,42 @@ Switch node is similar to condition node, but instead of passing execution using
 
 Timer node allows to delay the execution of the node system by given amount of ticks. If you want to execute some commands gradually, you can use this node to delay commands.
 
+### Event node
+
+Event node triggers picked event. 
+
+#### Custom data
+
+In custom data field, you can input an NBT compound tag like `{a:"string",b:10}`. That data will be passed to the event/dialogue which can be accessed in [expressions](./Expressions), Condition and Switch nodes. You can also use [parsed expression](./Dialogues#content-expressions) within this field.
+
+### Dialogue node
+
+Dialogue node is almost same as Event node, it shows a dialogue to the first player that was passed in the event. If there was no player passed from the trigger, then nothing will happen.
+
+### Script node
+
+Script node executes a function in a picked [script](./Scripts). Custom data field in Script node has practically the same function as Custom data in Event node's Custom data section. For exception that passed data can be accessed through `IScriptEvent.getValue(key)`, or `IScriptEvent.getValues()`.
+
+### Cancel node
+
+Cancel node allows to cancel trigger's default behavior (like canceling sending message to the players' chat on chat trigger).
+
 ## Hierarchy
 
 There are no restriction to the hierarchy, or how the nodes should be arranged in a specific order, however, for the event node to start, you need to specify the main node as described [on the Nodes](https://github.com/mchorse/mappet/wiki/Nodes#marking-the-node-as-main) page.
 
 ## Event context
 
-When events (or [dialogues](./Dialogues)) get triggered from somewhere some data gets passed into the event. There are two main variables that get into the context which are:
+When events (or [dialogues](./Dialogues)) get triggered from somewhere some data gets passed into the event. There are some variables that get into the context which are:
 
 * `subject` is the initiator of the event, for example, it's player on whom upon event was triggered via `/mp event trigger`.
+* `subject_name` is subject's name, for players it would be their username
 * `object` is an additional entity that was triggered with an event, for example in case with **On NPC interact trigger** the NPC which got right clicked is `subject` and `object` is the player that right clicked that NPC.
+* `object_name` is object's name, for players it would be their username
+* `player`, is the UUID of the first player, either `subject` or `object`, if no player found it will be empty string
+* `player_name`, is the username of the first player, either `subject_name` or `object_name`, if no player found it will be empty string
+* `npc`, is the UUID of the first NPC, either `subject` or `object`, if no NPC found it will be empty string
+* `npc_name`, is the display name of the first NPC, either `subject_name` or `object_name`, if no NPC found it will be empty string
 
 `subject` and `object` are UUID strings that can be used in commands or [expressions](./Expressions). Target buttons within [condition blocks](./Conditions) in **Subject** and **Object** states can be used in the same way.
 
