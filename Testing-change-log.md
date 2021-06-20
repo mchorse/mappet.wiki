@@ -40,7 +40,7 @@ List below of **possibly** breaking changes:
 
 * Added Player and NPC [target selectors](./Conditions#targeting) in condition blocks
 * Added `subject_name`, `object_name` `player`, `player_name`, `npc` and `npc_name` variables
-* Added Instant option to quests
+* Added [Instant option](./Quests#instant) to quests
 * Added NPC peaceful damage option
 * Added an ability to [spawn NPCs with an NPC tool without selecting a template](./NPC-tool#getting-an-npc-tool)
 * Added update frequency option to [emitter](./Emitter-block#update-frequency) and [region](./Region-block#update-frequency) blocks
