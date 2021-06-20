@@ -15,7 +15,7 @@ List below of **possibly** breaking changes:
 * [Added an ability to import](./Mappet-sound-events) `.ogg` sounds by placing them into `config/mappet/sounds/`, they will be available after resource pack reloading (i.e. `F3 + T`) as sound events `mp.sounds:...`
 * Added sound event option to Reaction nodes, so a sound event will be played when the player opens a dialogue or advances to the next reaction
 * Added `mpe` [target selector](./Mappet-target-selectors#mpe-selector) that allows to use very primitive math expressions to target entities with specific states
-* Added basic scripting API and script editor
+* Added [basic scripting API and script editor](./Scripts)
 * Added [Write state options](./Region-block#write-state) to region block
 * Added support of multiple [shapes](./Region-block#shapes) to region block
 * Added [states](./States) to NPCs
