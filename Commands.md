@@ -123,3 +123,11 @@ Saves current state and current player's inventory and quests.
 ### `/mp data load <preset> [global] [player]`
 
 Loads saved state and applies saved quests and inventory on given `[player]` (if `[player]` is omitted then the command will use the player that executed the command). `[global]` option allows to specify whether server states should be also updated from the saved state, by default it's enabled.
+
+## Script commands
+
+`/mp script` command provides a subcommand to work with [scripts](./Scripts):
+
+### `/mp script eval <player> <id> [function] [data]`
+
+Executes script's `[function]` (if not provided it will be assumed to be `main`) by `<id>` with additional context in form of player(s) found using `<player>` selector. Additional NBT `[data]` can be sent to the event execution and accessed using [IScriptEvent#getValues()](https://mchorse.github.io/mappet/mchorse/mappet/api/scripts/user/IScriptEvent.html#getValues--).
