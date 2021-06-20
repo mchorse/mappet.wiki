@@ -1,0 +1,1 @@
+If parts of the wiki don't make sense with the latest version you're using, or you weren't able to recreate examples (i.e. outdated information), feel free to report the page and section that is out of date on [community's Discord server](https://discord.gg/QhvbgSWpYn).
