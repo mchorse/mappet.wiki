@@ -32,7 +32,7 @@ List below of **possibly** breaking changes:
     * On player right click, when player right clicks in the air
 * Added [delay](./Trigger#delay) to trigger blocks
 * Added Event, Dialogue and Script nodes to [events](./Events) and [dialogues](./Dialogues)
-* Added allow retake, auto accept and condition options quest nodes
+* Added [allow retake, auto accept and condition options](Quest-chains#quest-node) to quest chain's quest nodes
 * Added an ability to cancel default behavior of triggers from events and scripts
 * Changed [trigger](./Trigger) to block based design (same as condition editor)
 
