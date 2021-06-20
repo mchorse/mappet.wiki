@@ -109,7 +109,7 @@ In an entity block, you can pick the property of given target (see below for mor
 
 Entity block supports following properties here are two lists of common and player-only properties. Player-only properties:
 
-* **Armor**, how much armor points does the player has, it should between `0` and `20`, where `20` is when player wears full diamond armor set.
+* **Armor**, how much armor points does the player has, it should between `0` and `20`, where `20` is when player wears a full diamond armor set.
 * **Experience level**, how many levels (the number in the middle of the level bar) does the player has.
 * **Hunger**, how many hunger points does the player has, `20` is the full hunger bar.
 * **Total experience**, how many experience points in total did a player accumulate, see [this page](https://minecraft.fandom.com/wiki/Experience#Leveling_up) for more information about exact values.
@@ -119,8 +119,8 @@ If player properties will be used with entities that aren't players, then the ou
 * **Health**, how many health points does the entity has, zombies, skeletons and players have `20` health points by default (`10` hearts).
 * **Is on ground**, boolean of whether the entity is on the ground (either walks or idles).
 * **Is sneaking**, boolean of whether the entity is sneaking.
-* **Is sprinting**, boolean of whether the entity is sprinting (technically any entity can sprint, but only players can sprint).
-* **Light (sky)**, what is the sky lighting value the entity is currently on. It outputs a value between `0` (fully underground) and `15` (fully on the sunlight).
+* **Is sprinting**, boolean of whether the entity is sprinting (technically any entity can sprint, but only players can sprint on regular basis).
+* **Light (sky)**, what is the sky lighting value the entity is currently on. It outputs a value between `0` (fully underground) and `15` (fully on the sunlight/moonlight, basically outside).
 * **Light (torch)**, what is the light source (torch, glowstone, lamps, etc.) lighting value the entity is currently on. It outputs a value between `13` (standing next to a light source) and `0` (fully out of any light source reach). 
 * **Ticks existed**, for how many ticks did an entity existed during runtime (this means that this value is lost once the server shutdown or player exits the world).
 * **X head rotation (pitch)**, what is the entity's vertical head rotation, it should be between `-90` (fully looking up) and `90` (fully looking down). 
