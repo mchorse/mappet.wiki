@@ -107,4 +107,4 @@ function main(c)
 }
 ```
 
-You can bind this script to a keybind using [event hotkeys](./Event-hotkeys) and then every time player presses the key it will teleport them to where they look.
+You can bind this script to a keybind using [trigger hotkeys](./Server-settings#trigger-hotkeys) and then every time player presses the key it will teleport them to where they look.
