@@ -103,6 +103,31 @@ Time condition mode can be:
 * **Is night?** checks whether it's night in the world (`12000` — `24000`).
 * **Range** checks whether world's time is between minimum (the left field) and maximum (the right field).
 
+### Entity block
+
+In an entity block, you can pick the property of given target (see below for more information about [target](./Conditions#targeting)) and compare the value of that entity's property using [comparison](./Conditions#comparison). 
+
+Entity block supports following properties here are two lists of common and player-only properties. Player-only properties:
+
+* **Armor**, how much armor points does the player has, it should between `0` and `20`, where `20` is when player wears full diamond armor set.
+* **Experience level**, how many levels (the number in the middle of the level bar) does the player has.
+* **Hunger**, how many hunger points does the player has, `20` is the full hunger bar.
+* **Total experience**, how many experience points in total did a player accumulate, see [this page](https://minecraft.fandom.com/wiki/Experience#Leveling_up) for more information about exact values.
+
+If player properties will be used with entities that aren't players, then the output value will be `0`. Common entity properties:
+
+* **Health**, how many health points does the entity has, zombies, skeletons and players have `20` health points by default (`10` hearts).
+* **Is on ground**, boolean of whether the entity is on the ground (either walks or idles).
+* **Is sneaking**, boolean of whether the entity is sneaking.
+* **Is sprinting**, boolean of whether the entity is sprinting (technically any entity can sprint, but only players can sprint).
+* **Light (sky)**, what is the sky lighting value the entity is currently on. It outputs a value between `0` (fully underground) and `15` (fully on the sunlight).
+* **Light (torch)**, what is the light source (torch, glowstone, lamps, etc.) lighting value the entity is currently on. It outputs a value between `13` (standing next to a light source) and `0` (fully out of any light source reach). 
+* **Ticks existed**, for how many ticks did an entity existed during runtime (this means that this value is lost once the server shutdown or player exits the world).
+* **X head rotation (pitch)**, what is the entity's vertical head rotation, it should be between `-90` (fully looking up) and `90` (fully looking down). 
+* **Y head rotation (yaw)**, what is the entity's horizontal head rotation, it should be between `-180` and `180`, where `0` is south, `-90` is east, `90` is west, and `-180`/`180` is north. North is a special case, so if you want to check whether player looks at north, use [expression comparison mode](./Conditions#expression-comparison) with `x > 179 || x < -179` expression.
+
+**Note**: boolean is a number that is either `1` (`true`) or `0` (`false`). For boolean properties, you can use **Is true** an **Is false** comparison modes.
+
 ### Condition block
 
 In a condition time block, you can edit the nested condition by clicking **Edit condition...** button which will open another condition editor on top of current condition editor. There you can edit conditions.
@@ -115,6 +140,8 @@ In most condition block editors, there is Target button which allows to toggle b
 * **Subject** targets the subject entity in [event's context](./Events#event-context).
 * **Object** targets the object entity in [event's context](./Events#event-context).
 * **Selector** targets one player by given [target selector](https://minecraft.fandom.com/wiki/Commands) (if target selector finds more than one player it return voids the check of the block).
+* **Player** targets the first player, i.e. if subject is a player, it will **target subject**, if object is a player, but subject is an NPC, then it **will target object**.
+* **NPC** targets the first NPC, i.e. if subject is an NPC, it will **target subject**, if object is an NPC, but subject is a player, then it **will target object**.
 
 ## Comparison
 
