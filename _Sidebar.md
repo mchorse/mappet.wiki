@@ -24,12 +24,13 @@
 ## Node-based mechanics
 
 * [Nodes](./Nodes)
-* [Events](./Events) - [Event hotkeys](./Event-hotkeys)
+* [Events](./Events)
 * [Dialogues](./Dialogues)
 * [Quest chains](./Quest-chains)
 
 ## Advanced mechanics
 
+* [Server settings](./Server-settings)
 * [Scripts](./Scripts)
 
 ## Miscellaneous
