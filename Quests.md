@@ -36,7 +36,7 @@ Cancelable toggle determines whether quest can be declined by the player in the 
 
 ### Instant
 
-Instant toggle determines whether the quest will be immediately completed, once all the goals were met without having to complete it manually in the [dialogue](./Dialogues).
+Instant toggle determines whether the quest will be immediately completed (and player will be rewarded), once all the goals are met (without having to handing it in manually in a [dialogue](./Dialogues)).
 
 ### Objectives
 
