@@ -89,7 +89,7 @@ You need **to be aware of following changes** when updating from `-dev1` to `-de
     * **World time** block, it allows to check world's time
 * Added a toggle [to disallow user closing dialogue](./Dialogues#disallowing-player-to-close-the-dialogue) until they reach the end
 * Added an option to reaction dialogue nodes to [mark reading of the dialogue](./Dialogues#dialogue-reading) (writing to states)
-* Added [event hotkeys](./Event-hotkeys) which allow to trigger events when a player presses a key
+* Added [event hotkeys](./Server-settings#trigger-hotkeys) which allow to trigger events when a player presses a key
 * Added [checker](./Checker) component which is a hybrid between [expressions](./Expressions) and [conditions](./Conditions)
 
 ## 💡 QoL
