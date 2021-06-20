@@ -6,17 +6,20 @@ Quest chains can be managed in [Mappet dashboard](./Mappet-dashboard). The last 
 
 Once you pick or create a quest chain, you'd see an editor like this:
 
-![Quest chain editor](https://i.imgur.com/1ANnXCV.png)
+![Quest chain editor](https://i.imgur.com/8RKtOWh.png)
 
 It works just like the node editor for dialogue and nodes, however, it provides only a single type of node in its system, and it's the quest node.
 
 ### Quest node
 
-Once you select a quest node beside the common **Title** field, there are also three fields:
+Once you select a quest node beside the common **Title** field, there are also following fields:
 
 * **Quest** field determines the quest by the given ID that will be used to display in the dialogue
-* **Quest giver** is the ID of an NPC, `[subject_id]` if the dialogue shown through `/mp dialogue open` [command](https://github.com/mchorse/mappet/wiki/Commands#mp-dialogue-open-target-id-subject_id), which will give quest, meaning you would be able to see the quest only if the NPC or the `[subject_id]` matches **Quest giver**
-* **Quest receiver** same thing as **Quest giver** but for completing quests, i.e. which NPC/`[subject_id]` allows to hand in the completed quest
+* **Quest giver** is checked against the **Subject** passed from dialogue's quest chain node, and if it matches, the player will be able to view and accept the quest
+* **Quest receiver**  is checked against the **Subject** passed from dialogue's quest chain node, and if it matches, the player will be able to hand in the quest and get the reward
+* **Auto accept** toggle allows accepting automatically the quest that meets **Quest giver** when entering the quests of the dialogue
+* **Allow retake** toggle allows retaking the quest that meets **Quest giver**. If there are multiple quests connected, and all of them are allowed to be retaken, then all of these quests connected can be retaken after fully completing quests in the chain. For example, we have three quests: A, B, and C. In order to retake quest A again, quests B and C must be completed first.
+* **Condition** [checker](./Checker) allows to setup a condition (beside the quest giver/receiver predicates) that allows to enable/disable quest (for example you can add a condition which checks whether the player holds an item, or talked to a specific NPC).
 
 ### Hierarchy
 
