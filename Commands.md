@@ -10,7 +10,21 @@ Adds some numerical value to `<id>` state.
 
 ### `/mp state clear <target> [id]`
 
-Removes the `<id>` state from `<target>`'s states. If `[id]` was omitted (not provided) then all states will be removed.
+Removes the `<id>` state from `<target>`'s states. If `[id]` was omitted (not provided) then all states will be removed. 
+
+`[id]` supports `*` wildcard masks which allow to remove multiple entries. For example you have following global (`~`) states:
+
+```
+quests.main=1
+quests.secondary=2
+mchorse.a=10
+mchorse.b=20
+mchorse.c=30
+minecraft.a=10
+minecraft.b=20
+```
+
+If you want to remove all states starting with `mchorse.`, you'll need to execute `/mp state clear ~ mchorse.*` command.
 
 ### `/mp state if <target> <id> <expression>`
 
@@ -92,6 +106,10 @@ Changes state of NPC entities found by `<target>` selector, with `[state]`. `[st
 
 Changes specific `<property>` of NPC entities found by `<target>` selector, with `[data...]`. The format of `[data...]` is completely depends upon the given `<property>`.
 
+### `/mp npc despawn <target>`
+
+This command despawns (instantly kills without death animation) all NPCs which were found by `<target>` selector. 
+
 ## Faction commands
 
 `/mp faction` command provides subcommands to work with [factions](./Factions):
@@ -112,9 +130,9 @@ Removes faction(s) score from player(s) found by `<target>` selector. If `[id]` 
 
 `/mp data` is a utility command that allows to load and save player states for debugging purposes.
 
-### `/mp data clear`
+### `/mp data clear [inventory]`
 
-Resets all data of the entire playthrough. States will be fully reset, and every player's quests and inventory will be reset as well.
+Resets all data of the entire playthrough. Global states will be fully reset, and every player's (even those who are **offline**) states, quests and **optionally** inventory (depending on `[inventory]`) will be reset as well. By default, inventories are not cleared unless you execute `/mp data clear true`.
 
 ### `/mp data save <preset>`
 
@@ -124,10 +142,22 @@ Saves current state and current player's inventory and quests.
 
 Loads saved state and applies saved quests and inventory on given `[player]` (if `[player]` is omitted then the command will use the player that executed the command). `[global]` option allows to specify whether server states should be also updated from the saved state, by default it's enabled.
 
+### `/mp data rencode <from> <to>`
+
+Re-encodes all the data files within world's `mappet/` folder from charset `<from>` to `<to>` charset. 
+
+This **isn't an essential** command, but was added due to character encoding issues with the first map by Creman, where the map had text display issues that appeared as gibberish because of Creman's system used Windows-1251 encoding, while other people used other than Windows-1251 encoding system-wide.
+
 ## Script commands
 
 `/mp script` command provides a subcommand to work with [scripts](./Scripts):
 
-### `/mp script eval <player> <id> [function] [data]`
+### `/mp script exec <player> <id> [function] [data]`
 
 Executes script's `[function]` (if not provided it will be assumed to be `main`) by `<id>` with additional context in form of player(s) found using `<player>` selector. Additional NBT `[data]` can be sent to the event execution and accessed using [IScriptEvent#getValues()](https://mchorse.github.io/mappet/mchorse/mappet/api/scripts/user/IScriptEvent.html#getValues--).
+
+### `/mp script eval <code...>`
+
+Evaluates given JS `<code...>`. `c` variable is available which is a `IScriptEvent` which contains either a player as a subject, or just server (depending on who executed that command).
+
+**IMPORTANT**: the command should be available only for OP players, and to non-player mechanisms that can execute commands (like command blocks, trigger, events, etc.) however it's not 100% certain that this command is safe, so make **frequent backups**.
