@@ -30,6 +30,7 @@
 
 ## Advanced mechanics
 
+* [HUD scenes](./HUD-scenes)
 * [Server settings](./Server-settings)
 * [Scripts](./Scripts)
 
