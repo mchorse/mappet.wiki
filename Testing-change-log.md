@@ -30,7 +30,7 @@ List below of **possibly** breaking changes:
 * Added Item (allows you to take and give items) and State (allows you to manage states) [trigger blocks](./Trigger#editing)
 * Added Trigger node which allows you to use triggers within events and dialogues
 * Added Quest node to dialogues which allows you offer and complete one quest to a player
-* Added HUD scenes mechanism which allows to use morphs as Head-Up Display
+* Added [HUD scenes](./HUD-scenes) mechanism which allows to use morphs as Head-Up Display
 * Removed Event, Dialogue and Script nodes in favor of Trigger node
 * Removed `quest` alias for Quest chains nodes
 
