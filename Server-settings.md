@@ -1,6 +1,6 @@
-Server settings is a panel in [Mappet's dashboard](./Mappet-dashboard) that allows to configure global per-world Mappet options. At the moment, you can edit global triggers and trigger hotkeys. The panel looks like this:
+Server settings is a panel in [Mappet's dashboard](./Mappet-dashboard) that allows to configure global per-world Mappet options. At the moment, you can edit trigger hotkeys, global triggers and global and player states. The panel looks like this:
 
-![Server settings panel](https://i.imgur.com/BreplTF.png)
+![Server settings panel](https://i.imgur.com/M5qvf1v.png)
 
 # Global triggers
 
@@ -44,3 +44,22 @@ Everything there should be straight forward:
 * Click under Keybind label (on **None** label), and you'd be able to set a single key that will trigger the triggers 
 * **Edit triggers...** allows you to setup [trigger blocks](./Trigger) that will be executed when a player will press a key
 * [Checker](./checker) under **Enabled** label allows you to setup an [expression](./Expressions) or [condition](./Conditions) under which triggers will be triggered
+
+# States editor
+
+The [states](./States) editor on the left allows you to edit server (global) and player states. Here is how it looks like:
+
+![States editor](https://i.imgur.com/nWcVDyq.png)
+
+Here is a break down of GUI elements that are shown above. 🔎 icon allows to open an overlay that will let you choose whose states can be edited. `~` is server's states, and separate player usernames are, obviously, player states. Once you pick whose states you'll be editing, you can add new states using ➕ icon button. 
+
+After a new row will be added, there will be 4 different fields:
+
+![State row](https://i.imgur.com/OKdjh6z.png)
+
+1. State's key.
+2. Upon clicking changes state's value type between number and string.
+3. State's value.
+4. Upon clicking removes this state from states.
+
+When editing state's key, make sure you don't leave it empty or have a same name as another state. It will turn red if the state's key you inputted is invalid.
