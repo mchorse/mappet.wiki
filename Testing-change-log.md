@@ -27,7 +27,7 @@ List below of **possibly** breaking changes:
 * Added GUI states editor to [server settings panel](./Server-settings#states-editor) and NPC editor
 * Added toggleable data caching, which should increase performance when a lot of data needs to be reused all the time
 * Added `/mp script eval <code...>` [command](./Commands#mp-script-eval-code) which allows to execute one-liner JS code
-* Added Item (allows you to take and give items) and State (allows you to manage states) trigger blocks
+* Added Item (allows you to take and give items) and State (allows you to manage states) [trigger blocks](./Trigger#editing)
 * Added Trigger node which allows you to use triggers within events and dialogues
 * Added Quest node to dialogues which allows you offer and complete one quest to a player
 * Added HUD scenes mechanism which allows to use morphs as Head-Up Display
