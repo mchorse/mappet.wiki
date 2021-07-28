@@ -1,14 +1,14 @@
 Scripts are programs that allow Mappet map makers to program custom game logic in JS (JavaScript, it has nothing to do with Java) programming language powered by [Nashorn](https://docs.oracle.com/javase/10/nashorn/introduction.htm) (ES5) scripting engine.
 
-If you don't know or have very little experience with JS, try finding some tutorials online that cover basics, like [this one](https://javascript.info/). This wiki isn't a JS wiki, you need to learn it elsewhere.
+If you don't know or have very little experience with JS, try finding some tutorials online that cover basics, like [this one](https://javascript.info/). **This wiki isn't a JS wiki**, you need to learn it elsewhere.
 
-Scripts can be executed either from [triggers](./Trigger) or from `/mp script eval` [command](./Commands#mp-script-eval-player-id-function-data). Scripts can be edited by going to world's `mappet/scripts/` folder, and creating there a `.js` file, and edit in a text editor of your choice, or directly in the game in the [Mappet's dashboard scripting panel](./Mappet-dashboard):
+Scripts can be executed either from [triggers](./Trigger) or from `/mp script exec` [command](./Commands#mp-script-exec-player-id-function-data). Scripts can be edited by going to world's `mappet/scripts/` folder, and creating there a `.js` file, and edit in a text editor of your choice, or directly in the game in the [Mappet's dashboard scripting panel](./Mappet-dashboard):
 
 ![Mappet's script editor](https://i.imgur.com/7a9lwKX.png)
 
 # Scripting
 
-The way scripts work: you define a function in the JS file, and then that function passes one argument, which is a `IScriptEvent` [object](https://mchorse.github.io/mappet/mchorse/mappet/api/scripts/user/IScriptEvent.html) which contains all the information you need about the event that was passed from a [trigger](./Trigger) or from `/mp script eval` command, like server (`IScriptServer`), world (`IScriptWorld`) and event related entities (`IScriptEntity`, subject and object). 
+The way scripts work: you define a function in the JS file, and then that function passes one argument, which is a `IScriptEvent` [object](https://mchorse.github.io/mappet/mchorse/mappet/api/scripts/user/IScriptEvent.html) which contains all the information you need about the event that was passed from a [trigger](./Trigger) or from `/mp script exec` command, like server (`IScriptServer`), world (`IScriptWorld`) and event related entities (`IScriptEntity`, subject and object). 
 
 Depending on the trigger, there might be no subject/object, or even world, for example server tick and server on load global triggers have only access to the server (`IScriptServer`). 
 
@@ -23,7 +23,13 @@ function main(c)
 }
 ```
 
-If we execute it with `/mp script eval @r up`, it will throw a random player in the air. To fully utilize scripts, you need to learn more about Mappet's scripting API, which can be found [here](https://mchorse.github.io/mappet/) for the latest version of Mappet. 
+If we execute it with `/mp script exec @r up`, it will throw a random player in the air. To fully utilize scripts, you need to learn more about Mappet's scripting API, which can be found [here](https://mchorse.github.io/mappet/) for the latest version of Mappet. 
+
+## In-game documentation
+
+Alternatively, Mappet comes with an in-game up-to-date documentation which also features code samples. You can open the in-game documentation in scripts panel, by pressing ❔ icon button under REPL icon, and there you'll find all the available scripting functions and APIs along with examples of how to use majority of them:
+
+![Mappet's in-game documentation](https://i.imgur.com/z0JvlXF.png)
 
 # Script editor
 
@@ -44,6 +50,19 @@ Script editor is a simple text editor that allows editing scripts directly in th
 Script themes can be managed in `Ctrl + 0`, Mappet, Script editor. Click on **Edit themes...** button and it will open theme editor where you can edit colors, add/remove themes. To pick current theme, simply click on desired theme in the sidebar on the left and close the theme editor.
 
 ![Syntax highlighting theme editor](https://i.imgur.com/jLolead.png)
+
+## REPL
+
+Another useful feature that Mappet's scripts panel is offering is a REPL (Read-Eval-Print Loop). REPL is basically an interactive console. You type into the console some JS code, it evaluates it, and then sends the result of the code's evaluation.
+
+Using REPL, you can experiment with short JS code snippets (for example you can throw yourself into the air by executing `c.getSubject().setMotion(0, 1, 0)` in the REPL) or using `mappet.dump(Object)` you can analyze what fields and methods Java objects have.
+
+![Mappet's REPL](https://i.imgur.com/DentjnX.png)
+
+REPL's code editor is same as script editor, for a couple of exceptions:
+
+* `Enter` key evaluates the code, so if you want to insert a new line, you need to press `Shift + Enter` key combo
+* `Ctrl + Arrow up` and `Ctrl + Arrow down` key combos allow to cycle through history of evaluated code snippets
 
 # Examples
 
@@ -72,15 +91,16 @@ function main(c)
 {
     // Get Forge's registry
     var forgeRegistries = Java.type("net.minecraftforge.fml.common.registry.ForgeRegistries");
-    var blocks = "";
+    var entities = [];
     
-    for each (var key in forgeRegistries.getKeys())
+    // Don't try with BLOCKS, it will be too much text and it will crash client or server
+    for each (var key in forgeRegistries.ENTITIES.getKeys())
     {
-        blocks += key.toString() + ", ";
+        entities.push(key.toString());
     }
     
-    // Send list of all loaded blocks to all players
-    c.send(blocks);
+    // Send list of all loaded entities to all players
+    c.send(entities.join(", "));
 }
 ```
 
