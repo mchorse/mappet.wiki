@@ -9,13 +9,13 @@ When updating, **make sure to ⚠ BACKUP ⚠ your worlds**!
 List below of **possibly** breaking changes:
 
 * If you used `/mp script eval` command, you'll need to change all these commands to `/mp script exec`
-* Event, Dialogue and Script nodes were removed in favor of Trigger node, there is a backward compatibility code put into place, however I'm not 100% sure whether it will work, it worked on my simple event
+* Event, Dialogue and Script nodes were removed in favor of Trigger node, there is a backward compatibility code put into place, however I'm not 100% sure whether it will work, it worked on my simple event test
 * `quest` alias for Quest chain node was removed, so if you have a map from `dev1` or `dev2`, quest chain nodes will get lost
 
 ## 🥵 New features 
 
-* Added REPL (interactive console) into scripts panel to test JS scripts
-* Added in-game scripting documentation (with code samples that can be directly tested out in REPL)
+* Added [REPL](./Scripts#repl) (interactive console) into scripts panel to test JS scripts
+* Added [in-game scripting documentation](./Scripts#in-game-documentation) (with code samples that can be directly tested out in REPL)
 * Added more scripting methods:
     * Added `mappet.dump(obj)` returns a String that contains dump of all `obj`'s Java methods and fields, so you can inspect the values with REPL like `print(mappet.dump(c.getSubject()))`
     * Added `IScriptEntity.isSame(IScriptEntity)` which allows to compare entities (generally `===` won't work with directly with Mappet's scripting wrappers)
@@ -26,7 +26,7 @@ List below of **possibly** breaking changes:
     * Added `IScriptEntity.isBurning()` and `IScriptEntity.setBurning(int)` methods to check and set entities on fire
 * Added GUI states editor to server settings panel and NPC editor
 * Added toggleable data caching, which should increase performance when a lot of data needs to be reused all the time
-* Added `/mp script eval <code...>` command which allows to execute one-liner JS code
+* Added `/mp script eval <code...>` [command](./Commands#mp-script-eval-code) which allows to execute one-liner JS code
 * Added Item (allows you to take and give items) and State (allows you to manage states) trigger blocks
 * Added Trigger node which allows you to use triggers within events and dialogues
 * Added Quest node to dialogues which allows you offer and complete one quest to a player
@@ -36,16 +36,15 @@ List below of **possibly** breaking changes:
 
 ## 💡 QoL
 
-* Added hidden option for charset
-* Added `/mp data rencode <from> <to>` command to re-encode Mappet's files from one charset to another
+* Added `/mp data rencode <from> <to>` [command to re-encode Mappet's files](./Commands#mp-data-rencode-from-to) from one charset to another
 * Added auto-disable option to emitter block
-* Added support for masks in `/mp state clear` for `[id]` argument, for example, you can use `/mp state clear ~ quests.*` to remove all quest related states
+* Added [support for masks](./Commands#mp-state-clear-target-id) in `/mp state clear` for `[id]` argument, for example, you can use `/mp state clear ~ quests.*` to remove all quest related states
 * Added formatting processing (i.e. `[` to `§`) for quest objective messages
 * Added arrow keys and Ctrl + left click dragging navigation into node graph editor
 * Added "Craft" button's title option to crafting tables
 * Added Recipe's description option to crafting recipes
-* Added `/mp npc despawn <target>` to despawn NPCs with a command
-* Added a `[inventory]` argument to `/mp data clear` to specify whether player inventories should be reset
+* Added `/mp npc despawn <target>` to [despawn NPCs with a command](./Commands#mp-npc-despawn-target)
+* Added a `[inventory]` [argument to](./Commands#mp-data-clear-inventory) `/mp data clear` to specify whether player inventories should be reset
 * Added target option to sound trigger
 * Added a button in player's inventory to open player journal
 * Added immovable option to NPCs
