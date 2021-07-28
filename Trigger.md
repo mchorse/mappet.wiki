@@ -4,17 +4,19 @@ Trigger is a component of many Mappet features which allows you to bind some res
 
 But after clicking on this button a block based editor (like [condition](./Conditions) block editor) will appear:
 
-![Trigger editor](https://i.imgur.com/EX1p5tq.png)
+![Trigger editor](https://i.imgur.com/nBuaegY.png)
 
 ## Editing
 
 Right click on the left part of the trigger editor, **Add a trigger...**, and add a new trigger block. Trigger editor supports following trigger blocks:
 
 * **Command** block, it executes a Minecraft command when trigger gets triggered
-* **Sound event** block, it plays a sound event when trigger gets triggered
+* **Sound event** block, it plays a sound event when trigger gets triggered, you can also choose Target whether the sound will be played to every player (Global), or only to the Player that triggered that trigger
 * **Event** block, it triggers an [event](./Events) when trigger gets triggered
 * **Dialogue** block, it will try to open a [dialogue](./Dialogues) to the first player when trigger gets triggered
 * **Script** block, it executes a [script](./Scripts) (with optional function name, `main` is default) when trigger gets triggered
+* **Item** block, it can give or take items from players
+* **State** block, it can add, set and remove global and player [states](./States)
 
 The fields within these blocks are pretty self-explanatory, just a button to pick the ID of the event, sound event, dialogue or script, or a text field to input the command.
 
