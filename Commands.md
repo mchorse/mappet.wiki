@@ -161,3 +161,19 @@ Executes script's `[function]` (if not provided it will be assumed to be `main`)
 Evaluates given JS `<code...>`. `c` variable is available which is a `IScriptEvent` which contains either a player as a subject, or just server (depending on who executed that command).
 
 **IMPORTANT**: the command should be available only for OP players, and to non-player mechanisms that can execute commands (like command blocks, trigger, events, etc.) however it's not 100% certain that this command is safe, so make **frequent backups**.
+
+## HUD scene commands
+
+`/mp hud` command provides a subcommand to work with [HUD scenes](./HUD-scenes):
+
+### `/mp hud setup <target> <id>`
+
+Adds an HUD scene by `<id>` which will display to all players found by `<target>` selector. If scene by given `<id>` was already added earlier, and didn't expire, then it will be started over again.
+
+### `/mp hud close <target> [id]`
+
+Closes an HUD scene by `[id]` of all players found by `<target>` selector. If player(s) didn't have such HUD scene by `[id]` nothing will happen. If `[id]` was omitted, then all HUD scenes will be removed from players by `<target>` selector.
+
+### `/mp hud morph <target> <id> <index> <nbt>`
+
+Changes the morph in player's scene by `<id>` for all players matching `<target>` selector at given `<index>` in the scene with a morph constructed from `<nbt>`. If the player won't have the scene, or a HUD morph at given `<index>`, nothing will happen.
