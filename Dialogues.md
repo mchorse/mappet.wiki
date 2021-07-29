@@ -13,10 +13,11 @@ Once you pick or create a dialogue, you'd see an editor like this:
 Dialogue node system supports following types of nodes:
 
 * **All** event nodes (for exception of **Timer node**)
-* **Reply** node allows to provide dialogue reply options that player can pick from
-* **Reaction** node allows to provide dialogue reaction to whomever you have dialogue with
-* **Crafting** node allows to provide [crafting table](./Crafting-tables) that will be offered to the player to trade
-* **Quest chain** node allows to provide quests (using [quest chains](./Quest-chains)) that will be offered to the player to take or complete
+* **Reply** node allows you to provide dialogue reply options that player can pick from
+* **Reaction** node allows you to provide dialogue reaction to whomever you have dialogue with
+* **Crafting** node allows you to provide [crafting table](./Crafting-tables) that will be offered to the player to trade
+* **Quest chain** node allows you to provide quests (using [quest chains](./Quest-chains)) that will be offered to the player to take or complete
+* **Quest** node allows you to offer and complete a single [quest](./Quests)
 
 #### Disallowing player to close the dialogue
 
@@ -61,6 +62,12 @@ Quest chain node offers quest(s) to the player based on the quest chain by given
 Subject text field allows you to specify an ID that should match in the quest chain the **Quest provider** and **Quest receiver** fields. Same as in Reaction and Reply nodes, **Subject** text field supports [expressions](./Dialogues#content-expressions) meaning you can pass custom subject value provided through `/mp dialogue open`'s `[data]` [argument](./Commands#mp-dialogue-open-target-id-data).
 
 See [quest chains](./Quest-chains#quest-node) page for more information.
+
+### Quest node
+
+Quest node can be used to offer and complete a single quest to the player in the dialogue (you can pick the quest by clicking **Pick a quest...** button). If the player doesn't have picked quest, then the quest will be offered to accept. If the player has it, but they didn't complete it yet, the quest will be displayed, but you can't do anything about it. Finally, if the player has the quest and completed it, then the player can complete the quest and take the reward.
+
+Once player presses back, accept or complete buttons, the dialogue will continue its flow (there is no support for binary mode or all-or-nothing depending on the state of the quest, so you'll have to implement your own checks manually). 
 
 ## Hierarchy
 
