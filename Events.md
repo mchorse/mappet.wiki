@@ -16,10 +16,8 @@ Event system supports following types of nodes:
 * **Condition** node allows to check an [expression](./Expressions), and depending on the evaluated result of the expression direct the flow
 * **Switch** node allows to direct the execution flow depending on the output of the given [expression](./Expressions)
 * **Timer** node allows to delay the execution
-* **Event** node allows to trigger an event with current context's data (and optionally pass extra data)
-* **Dialogue** node allows to open a [dialogue](./Dialogues) to the current event's first player (and optionally pass extra data)
-* **Script** node allows to execute a [script's](./Scripts) function with current context's data (and optionally pass extra data)
 * **Cancel** node allows to cancel trigger's execution
+* **Trigger** node allows to trigger a [trigger](./Trigger), which allows you to trigger commands, sounds, events, dialogues, scripts and etc.
 
 ### Command node
 
@@ -55,25 +53,34 @@ Switch node is similar to condition node, but instead of passing execution using
 
 Timer node allows to delay the execution of the node system by given amount of ticks. If you want to execute some commands gradually, you can use this node to delay commands.
 
-### Event node
-
-Event node triggers picked event. 
-
-#### Custom data
-
-In custom data field, you can input an NBT compound tag like `{a:"string",b:10}`. That data will be passed to the event/dialogue which can be accessed in [expressions](./Expressions), Condition and Switch nodes. You can also use [parsed expression](./Dialogues#content-expressions) within this field.
-
-### Dialogue node
-
-Dialogue node is almost same as Event node, it shows a dialogue to the first player that was passed in the event. If there was no player passed from the trigger, then nothing will happen.
-
-### Script node
-
-Script node executes a function in a picked [script](./Scripts). Custom data field in Script node has practically the same function as Custom data in Event node's Custom data section. For exception that passed data can be accessed through `IScriptEvent.getValue(key)`, or `IScriptEvent.getValues()`.
-
 ### Cancel node
 
 Cancel node allows to cancel trigger's default behavior (like canceling sending message to the players' chat on chat trigger).
+
+### Trigger node
+
+Trigger node triggers a user configured [trigger](./Trigger). The cool thing about it is that you can do multiple things with triggers like playing sounds; trigger events, dialogues, and scripts; give and take items, and change states without using commands.
+
+#### Trigger's cancel toggle
+
+Cancel toggle changes the behavior the way trigger node treats canceled value from its trigger blocks. For example, event, dialogue, script, and item trigger blocks can cancel the trigger (event and dialogue trigger blocks can cancel by using Cancel node, script trigger block can call `IScriptEvent.cancel()`, and item trigger block can cancel when there is no item in player's inventory). 
+
+This canceling behavior trigger node can use in two ways:
+
+* When Cancel toggle is **enabled**: then the event or dialogue will also send cancel signal
+* When Cancel toggle is **disabled**: then the cancel signal from triggers will be used as signal that will affect the further execution, i.e. if the trigger was canceled, then the execution will halt down the line (unless binary toggle is enabled, then it will use output node at index `1` to pass the execution instead of output node `0`)
+
+#### Custom data
+
+In custom data field, you can input an NBT compound tag like `{a:"string",b:10}`. That data will be passed to the event, dialogue or script, which can be accessed in [expressions](./Expressions), Condition and Switch nodes in events and dialogues trigger blocks. For scripts trigger blocks, `IScriptEvent.getValue(key)` or `IScriptEvent.getValues()` can be used to read that custom data.
+
+You can also use [parsed expression](./Dialogues#content-expressions) within this field. For example, if you want to pass random value as a variable, you can input:
+
+```
+{var:${floor(random(0, 10))}}
+```
+
+And in trigger's events, dialogues and scripts trigger blocks, `var` variable will be available.
 
 ## Hierarchy
 
