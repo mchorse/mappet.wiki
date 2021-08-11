@@ -2,6 +2,42 @@ This document covers technical changes made to Mappet over testing periods so th
 
 When updating, **make sure to ⚠ BACKUP ⚠ your worlds**!
 
+# `-rc1` to `-rc3`
+
+## 🔨 Breaking changes
+
+There should be none.
+
+## 🥵 New features 
+
+* Added UI scripting API that allows creating custom GUIs (Graphical User Interfaces)
+* Added new scripting methods:
+    * `IScriptFactory.createUI()` allows to build UIs using different UI components
+    * `IScriptPlayer.getUIContext()` processes UI input from the player when a custom UI screen is opened
+    * `IScriptPlayer.openUI(IMappetUIBuilder)` opens built UI with `IScriptFactory.createUI()` for this player
+    * `IScriptPlayer.closeUI()` close any GUI (but not pause menu GUI) player has opened
+    * `IScriptPlayer.getSkin()` returns player's skin in `minecraft:skins/...` format
+    * `IScriptPlayer.sendRaw(INBT)` sends raw message, like using `/tellraw` command
+    * `IScriptPlayer.sendTitleDurations(int, int, int)`, `IScriptPlayer.sendTitle(String)`, `IScriptPlayer.sendSubtitle(String)`, and `IScriptPlayer.sendActionBar(String)` which are basically work like `/title` command
+    * `INBTCompound.setNBT(String, String)` a short hand for `compound.setCompound("key", mappet.createCompound("{...}"))`
+    * `IScriptEvent.scheduleScript(int, ScriptObjectMirror)` schedules a JS function (either anonymous or function reference)
+* Added **Manage libraries...** button in the script editor, which allows to load other scripts as libraries
+
+## 💡 QoL
+
+* Added sections to in-game documentations
+* Added **Run script** button to script editor
+
+## 🩹 Fixes
+
+* Fixed crash on dedicated server due to new HUD morph changes
+* Fixed players losing states and quests data on Mohist
+* Fixed crash when empty reaction was given in the dialogue
+* Fixed missing `/mp hud` commands help messages
+* Fixed HUD morphs not animating when updating with `/mp hud` morph command
+* Fixed JS scripts over 64kb kick out of the server (big thanks to Joziah2 for thoroughly testing it)
+* Fixed hex numbers (like `0xff00ff00`) are not getting highlighted as other numbers
+
 # `-dev3` to `-rc1`
 
 ## 🔨 Breaking changes
