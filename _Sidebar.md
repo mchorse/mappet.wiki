@@ -33,6 +33,7 @@
 * [HUD scenes](./HUD-scenes)
 * [Server settings](./Server-settings)
 * [Scripts](./Scripts)
+* [UIs](./UIs)
 
 ## Miscellaneous
 
