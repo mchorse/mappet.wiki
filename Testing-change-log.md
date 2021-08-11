@@ -10,7 +10,7 @@ There should be none.
 
 ## 🥵 New features 
 
-* Added UI scripting API that allows creating custom GUIs (Graphical User Interfaces)
+* Added [UI scripting API](./UIs) that allows creating custom GUIs (Graphical User Interfaces)
 * Added new scripting methods:
     * `IScriptFactory.createUI()` allows to build UIs using different UI components
     * `IScriptPlayer.getUIContext()` processes UI input from the player when a custom UI screen is opened
