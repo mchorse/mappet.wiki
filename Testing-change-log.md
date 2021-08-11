@@ -21,7 +21,7 @@ There should be none.
     * `IScriptPlayer.sendTitleDurations(int, int, int)`, `IScriptPlayer.sendTitle(String)`, `IScriptPlayer.sendSubtitle(String)`, and `IScriptPlayer.sendActionBar(String)` which are basically work like `/title` command
     * `INBTCompound.setNBT(String, String)` a short hand for `compound.setCompound("key", mappet.createCompound("{...}"))`
     * `IScriptEvent.scheduleScript(int, ScriptObjectMirror)` schedules a JS function (either anonymous or function reference)
-* Added **Manage libraries...** button in the script editor, which allows to load other scripts as libraries
+* Added [**Manage libraries...**](./Scripts#script-libraries) button in the script editor, which allows to load other scripts as libraries
 
 ## 💡 QoL
 
