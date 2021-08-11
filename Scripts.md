@@ -64,6 +64,44 @@ REPL's code editor is same as script editor, for a couple of exceptions:
 * `Enter` key evaluates the code, so if you want to insert a new line, you need to press `Shift + Enter` key combo
 * `Ctrl + Arrow up` and `Ctrl + Arrow down` key combos allow to cycle through history of evaluated code snippets
 
+## Script libraries
+
+Script libraries allow you to organize code into separate files. Let's say you have some common functions which are used in multiple scripts. Instead of copy pasting that code across multiple files, you can move specific functions to a separate file, and add it as a library to all scripts that use that function.
+
+You can manage libraries by clicking on **Manage libraries...** button:
+
+![Manage libraries... icon](https://i.imgur.com/jsCRZ3s.png)
+
+After clicking it, an overlay will popup and you'd be able manage libraries there. To add a library, right click in the middle of the popup, and **Add a library...**. Then you will be able to pick the script you want to be used as a library, and close the second popup. To remove a library, select a library, right click the list and click **Remove this library...**
+
+### Example
+
+So when we have two scripts, `main`:
+
+```js
+function main(c)
+{
+    librarySayHi(c);
+}
+```
+
+And `library`:
+
+```js
+function librarySayHi(c)
+{
+    c.send("Hi!");
+}
+```
+
+You can add `library` to `main` script, and it will be able to use `librarySayHi` function within `main`. **BEWARE**: due to the nature of implementation, global variables and classes implemented through `prototype`, **won't be accessible** globally to all scripts. So if you want global variables and classes to be shared all within one context, you'll need to create a single script that will combine all of the scripts. 
+
+### Unique
+
+Enabling **Unique** toggle is **highly recommended** when using libraries, as it won't have to read, join and evaluate multiple scripts every time script gets executed via trigger or `/mp script exec` command. 
+
+In a couple of words, when **Unique** is enabled, the script won't get unloaded after it gets executed, but rather it gets cached, and it can be run again without reading, joining and executing the code, thus making it also possible to reuse global variables within current script's context.
+
 # Examples
 
 ## Calling Minecraft code directly
