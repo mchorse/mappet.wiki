@@ -6,18 +6,31 @@ When updating, **make sure to ⚠ BACKUP ⚠ your worlds**!
 
 ## 🔨 Breaking changes
 
-There should be none.
+List below of breaking changes:
+
+* All graphics UI component methods now return a `Graphics` instance instead of `UIGraphicsComponent`. If you used chaining, i.e. `graphics.rect(...).image(...).rect(...)`, you'll need to break down this expression into three separate lines.
 
 ## 🥵 New features 
 
 * Added new scripting methods:
-     * `IMappetStates.resetMasked(String)` which allows to remove states that support `*` wildcards 
-     * `UITextComponent.textAnchor(float)` which allows to adjust horizontal alignment
+     * Added `IMappetStates.resetMasked(String)` which allows to remove states that support `*` wildcards 
+     * Added `UITextComponent.textAnchor(float)` which allows to adjust horizontal alignment
+     * Added `UIGraphicsComponent.shadow(int, int, int)` which allows to draw a drop shadow
+     * Added alternative methods to `UIGraphicsComponent` to create graphic elements
+     * Added `Graphics` to documentation which has similar API to `UIComponent` to position graphic elements (i.e. `x()`, `y()`, `xy()`, etc.)
+     * Added `UIComponent.context(String, String, String, int)` to add context menus to UI components
+     * Added `UITrackpadComponent.amplitudes(int, int, int)` and `UITrackpadComponent.increment(int)` which configures how much to the value gets added
+     * Added `UIButtonComponent.noBackground()`, `UITextboxComponent.noBackground()` and `UITextareaComponent.noBackground()` methods to hide the background of UI components
+     * Changed all of `UIGraphicsComponent` graphics factory methods (i.e. `.rect()`, `.gradient()`, `.image()`, `.text()`, `.icon()`, etc.) to return `Graphic` instance instead of `UIGraphicsComponent`
 * Added more [global triggers](./Server-settings#global-triggers):
      * On player death trigger
      * On player item pick up trigger
+     * On player close container
+     * On block interact
+     * On open player journal
 * Added option Toggle mode to [trigger hotkeys](./Server-settings#trigger-hotkeys) which allows trigger that key not only when it was pressed down, but also second time when it gets released (`down`, `0` or `1`, variable determines whether key was pressed or released)
 * Added documentation search (select function name, right click it, and it should display **Open docs...** context menu item)
+* Added Morph condition and trigger blocks
 
 ## 💡 QoL
 
@@ -26,6 +39,10 @@ There should be none.
 * Added mod options X and Y offsets to player journal button
 * Added support for `~` (server) as a target for `/mp event trigger` and `/mp script exec` commands
 * Added a run button to crafting table, quest, event and dialogue panels to try out the changes (i.e. open crafting table, accept quest, trigger event and open dialogue)
+* Added mod option to disable NPC tool gun for non-OP users (enabled by default)
+* Added an option to collect objective to ignore NBT data during item matching process
+* Added `%ID%.slot` value to item stack UI component, which tells from which player inventory slot was item chosen, and `-1` from elsewhere (i.e. from creative search or got pasted)
+* Changed layout of global triggers section in server settings
 * Renamed trigger delay to frequency
 
 ## 🩹 Fixes
@@ -34,6 +51,7 @@ There should be none.
 * Fixed concurrent modification crash when trigger completes quest
 * Fixed numerous typos in script code samples
 * Fixed `Run script` button reloads script twice and thus resetting global variables
+* Fixed `UILabelBaseComponent.color(int)` not working with textbox and textarea UI components
 
 # `-rc1` to `-rc3`
 
