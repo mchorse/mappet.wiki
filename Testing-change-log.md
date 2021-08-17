@@ -2,6 +2,39 @@ This document covers technical changes made to Mappet over testing periods so th
 
 When updating, **make sure to ⚠ BACKUP ⚠ your worlds**!
 
+# `-rc3` to `-rc4`
+
+## 🔨 Breaking changes
+
+There should be none.
+
+## 🥵 New features 
+
+* Added new scripting methods:
+     * `IMappetStates.resetMasked(String)` which allows to remove states that support `*` wildcards 
+     * `UITextComponent.textAnchor(float)` which allows to adjust horizontal alignment
+* Added more [global triggers](./Server-settings#global-triggers):
+     * On player death trigger
+     * On player item pick up trigger
+* Added option Toggle mode to [trigger hotkeys](./Server-settings#trigger-hotkeys) which allows trigger that key not only when it was pressed down, but also second time when it gets released (`down`, `0` or `1`, variable determines whether key was pressed or released)
+* Added documentation search (select function name, right click it, and it should display **Open docs...** context menu item)
+
+## 💡 QoL
+
+* Added ability to skip `)`, `]`, `}`, second `"` and `'` when typing in the script editor
+* Added object entity (if there is an entity that killed NPC) to NPC death trigger
+* Added mod options X and Y offsets to player journal button
+* Added support for `~` (server) as a target for `/mp event trigger` and `/mp script exec` commands
+* Added a run button to crafting table, quest, event and dialogue panels to try out the changes (i.e. open crafting table, accept quest, trigger event and open dialogue)
+* Renamed trigger delay to frequency
+
+## 🩹 Fixes
+
+* Fixed `Run script` button glitches when toggling sidebar
+* Fixed concurrent modification crash when trigger completes quest
+* Fixed numerous typos in script code samples
+* Fixed `Run script` button reloads script twice and thus resetting global variables
+
 # `-rc1` to `-rc3`
 
 ## 🔨 Breaking changes
