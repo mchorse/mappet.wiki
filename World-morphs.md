@@ -17,7 +17,7 @@ For example, this command will spawn a diamond hoe above your head for 5 seconds
 /mp morph add world 100 ~ ~2.5 ~ 0 0 {Name:"item"}
 ```
 
-### Via scripts
+### Via [scripts](./Scripts)
 
 You can use `IScriptEntity.displayMorph()` or `IScriptWorld.displayMorph()` to spawn a world morph:
 
