@@ -13,7 +13,7 @@ List below of breaking changes:
 
 ## 🥵 New features 
 
-* Added world morphs feature which allows using commands or scripting to add temporary client side morphs for visual effects:
+* Added [world morphs](./World-morphs) feature which allows using commands or scripting to add temporary client side morphs for visual effects:
     * Added `/mp morph add entity <target> <expiration> <rotate> <x> <y> <z> <yaw> <pitch> <morph>` command that spawns 
     * Added `/mp morph add world <expiration> <x> <y> <z> <yaw> <pitch> <morph>` command
     * Added `IScriptEntity.displayMorph()` and `IScriptWorld.displayMorph()` (these two methods have multiple method variants)
