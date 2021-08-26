@@ -44,7 +44,7 @@ List below of breaking changes:
 
 ## 🩹 Fixes
 
-* Changed some of global trigger IDs:
+* Changed some of global trigger IDs (with backward compatibility system in place):
     * `chat` -> `player_chat`
     * `break_block` -> `block_break`
     * `place_block` -> `block_place`
