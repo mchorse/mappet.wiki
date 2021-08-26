@@ -2,6 +2,64 @@ This document covers technical changes made to Mappet over testing periods so th
 
 When updating, **make sure to ⚠ BACKUP ⚠ your worlds**!
 
+# `-rc4` to `-rc5`
+
+## 🔨 Breaking changes
+
+List below of breaking changes:
+
+* If you already used `UIComponent.marginBotom()` function for UI components, rename all `.marginBotom()` calls to `.marginBottom()` (two `t`s instead of one)
+* Some global trigger IDs were changed internally, I did put a backward compatibility system in place with triggers mentioned below, however, I can't 100% guarantee this, so if that system fails then you'll have to setup those triggers again
+
+## 🥵 New features 
+
+* Added world morphs feature which allows using commands or scripting to add temporary client side morphs for visual effects:
+    * Added `/mp morph add entity <target> <expiration> <rotate> <x> <y> <z> <yaw> <pitch> <morph>` command that spawns 
+    * Added `/mp morph add world <expiration> <x> <y> <z> <yaw> <pitch> <morph>` command
+    * Added `IScriptEntity.displayMorph()` and `IScriptWorld.displayMorph()` (these two methods have multiple method variants)
+* Added new scripting methods:
+    * Added `IScriptPlayer.setXp(int, int)`, `IScriptPlayer.addXp(int)`, `IScriptPlayer.getXpLevel()`, and `IScriptPlayer.getXpPoints()` which allow to access player's experience
+    * Added `IScriptEntity.setFallDistance(float)` and `IScriptEntity.getFallDistance()` which allow to access entity's fall distance (you can reset fall damage when teleporting using `.setFallDistance(0)`
+    * Added `IScriptEntity.swingArm(int)` to trigger entity's arm hitting animation
+    * Added `IScriptEntity.getWidth()` and `IScriptEntity.getHeight()` to query entity's hitbox size
+    * Added `Graphic.hoverOnly()` which allows to make graphic appear only when mouse cursor is within graphic's bounding box
+    * Added `IScriptEntity.damageAs(IScriptEntity, float)` and `IScriptEntity.damageWithItemsAs(IScriptPlayer)` to damage entities using other entities as context (i.e. allowing to agro mobs, apply enchantment effects, etc.)
+    * Added `IScriptPlayer.playSound(String, double, double, double, float, float)` to play sound event only to specific person
+    * Added `IScriptPlayer.playRelativeSound(String, float, float)` to play sound event without position in the world
+    * Added `IScriptPlayer.setupHUD(String)`, `IScriptPlayer.changeHUDMorph(String, int, AbstractMorph)`, `IScriptPlayer.changeHUDMorph(String, int, INBTCompound)`, `IScriptPlayer.closeAllHUD()`, and `IScriptPlayer.closeHUD(String)` to manage HUD scenes through scripting API
+* Added new global triggers:
+    * Added player respawn trigger
+    * Added entity death trigger
+    * Added left click block trigger (works only for survival mode left clicks)
+* Changed context's data being copied when scheduling scripts rather than getting linked
+
+## 💡 QoL
+
+* Added tooltip to **Edit triggers...** button that shows how many triggers are present
+* Added default display title to Trigger node that shows how many triggers that node has
+* Added how many triggers do global triggers have in the list
+* Added custom data option to event, dialogue and script triggers
+* Added `x`, `y`, and `z` variables for trigger and region blocks that represent trigger or region block's position in the world
+* Removed locked icon and black overlay for item slot UI element when it's disabled
+
+## 🩹 Fixes
+
+* Changed some of global trigger IDs:
+    * `chat` -> `player_chat`
+    * `break_block` -> `block_break`
+    * `place_block` -> `block_place`
+    * `interact_block` -> `block_interact`
+    * `damage_entity` -> `entity_damaged`
+* Changed Blockbuster mod to be an optional dependency rather than required
+* Fixed `IScriptEntity.getMotion().z` returning position Z rather than motion Z
+* Fixed typo in `UIComponent.marginBotom()` to `UIComponent.marginBottom()`
+* Fixed HUD morphs copying lighting of player's in the world
+* Fixed HUD morphs transparency issue (by depth sorting before rendering)
+* Fixed crafting recipe's visible option not saving
+* Fixed **Copy camera information** context menu removed from morph UI component (when UI debug mod option is enabled)
+* Fixed syntax highlighting issues regarding function names
+* Fixed dedicated server crash due to UI components
+
 # `-rc3` to `-rc4`
 
 ## 🔨 Breaking changes
