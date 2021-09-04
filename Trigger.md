@@ -17,11 +17,12 @@ Right click on the left part of the trigger editor, **Add a trigger...**, and ad
 * **Script** block, it executes a [script](./Scripts) (with optional function name, `main` is default) when trigger gets triggered
 * **Item** block, it can give or take items from players
 * **State** block, it can add, set and remove global and player [states](./States)
+* **Morph** block, it morphs player or an NPC found by the target selector
 
 The fields within these blocks are pretty self-explanatory, just a button to pick the ID of the event, sound event, dialogue or script, or a text field to input the command.
 
-### Delay
+### Frequency
 
-Meanwhile, delay field that present in every block allows to specify how often in ticks to trigger the action within the trigger block. It's only useful for triggers that are called very often, for example on server tick or on NPC tick. 
+Meanwhile, frequency (formerly known as `delay`) field that present in almost every trigger block, allows you to specify how often in ticks to trigger the action within the trigger block. It's only useful for triggers that are called very often, for example on server tick or on NPC tick.
 
 For example, if you want to execute a command every 20 ticks instead of every tick, in an NPC tick trigger, you input `20` into delay field, and it will execute your command in the Command trigger block every 20 ticks (every 1 second).
