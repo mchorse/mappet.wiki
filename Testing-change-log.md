@@ -86,7 +86,7 @@ List below of breaking changes:
      * On player close container
      * On block interact
      * On open player journal
-* Added option Toggle mode to [trigger hotkeys](./Server-settings#trigger-hotkeys) which allows trigger that key not only when it was pressed down, but also second time when it gets released (`down`, `0` or `1`, variable determines whether key was pressed or released)
+* Added option [Toggle mode](./Server-settings#toggle-mode) to trigger hotkeys which allows trigger that key not only when it was pressed down, but also second time when it gets released (variable's name is `down`, `0` or `1`, variable determines whether key was pressed or released)
 * Added documentation search (select function name, right click it, and it should display **Open docs...** context menu item)
 * Added Morph condition and trigger blocks
 
