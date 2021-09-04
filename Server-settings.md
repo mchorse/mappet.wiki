@@ -1,26 +1,34 @@
 Server settings is a panel in [Mappet's dashboard](./Mappet-dashboard) that allows to configure global per-world Mappet options. At the moment, you can edit trigger hotkeys, global triggers and global and player states. The panel looks like this:
 
-![Server settings panel](https://i.imgur.com/M5qvf1v.png)
+![Server settings panel](https://i.imgur.com/Xx24JgW.png)
 
 # Global triggers
 
-Global triggers allow to attach [triggers](./Trigger) to a specific action that will happen in the world, which was added by Mappet. Some global triggers may pass additional data to [events](./Events), [dialogues](./Dialogues) or [scripts](./Scripts). At the moment, Mappet provides following global triggers:
+Global triggers allow map makers to attach [triggers](./Trigger) to specific events that will happen in the world (or on the server). Some global triggers may pass additional data to [events](./Events), [dialogues](./Dialogues) or [scripts](./Scripts). Here is the list of global triggers that is available in Mappet:
 
-|Trigger name|Cancelable|Data|Description|
-|------------|----------|---------|-----------|
-|On chat message|**Yes**|`message` is the message that player sent|When a player sends a chat message (but not commands). **When canceled**: no message will be sent to players.|
-|On block break|**Yes**|`block` is the block ID that was broken, like `minecraft:stone`. `meta` is block meta value `0`-`15`. `x` is integer X coordinate where block was broken. `y` is integer Y coordinate where block was broken. `z` is integer Z coordinate where block was broken|When a player breaks a block. **When canceled**: blocks won't be destroyed.|
-|On block place|**Yes**|`block` is the block ID that was placed, like `minecraft:stone`. `meta` is block meta value `0`-`15`. `x` is integer X coordinate where block was placed. `y` is integer Y coordinate where block was placed. `z` is integer Z coordinate where block was placed|When a player places a block. **When canceled**: blocks won't be placed.|
-|On entity hit|**Yes**|`damage` is health points that player inflicted upon an entity.|When player inflicts damage either by hitting it directly, or shooting from a bow (indirectly). **When canceled**: the damage won't be inflicted.|
-|On server load|**No**|N/A|When server gets loaded.|
-|On server tick|**No**|N/A|When server updates one tick. **Be careful**: with this trigger, it runs every tick so it might be CPU intensive, use [trigger delays](./Trigger#delay) to minimize amount of trigger calls.|
-|On player log in|**No**|N/A|When logs in on the server.|
-|On player left click|**No**|N/A|When player left clicks in the **air** (left clicking on entities or blocks **won't work**).|
-|On player right click|**No**|N/A|When player right clicks in the **air** (right clicking on entities or blocks **won't work**).|
+* Block: broken by player
+* Block: clicked by player
+* Block: interacted by player
+* Block: placed by player
+* Entity: death
+* Entity: hurt
+* Player: chat
+* Player: closed container
+* Player: death
+* Player: left click (air)
+* Player: logged in
+* Player: opened journal
+* Player: picked up an item 
+* Player: respawn
+* Player: right click (air)
+* Server: loaded
+* Server: ticking
+
+For more information about the available variables, cancelability, and tips, check the documentation included within global triggers panel.
 
 ## Cancelable triggers
 
-As you could see, some of these triggers can be canceled. To cancel an event, you need to either add a Cancel node to the [event](./Event), and that node must be executed, or call `IScriptEvent.cancel()` from a [script](./Scripts):
+Some of these global triggers can be canceled, as you can figure out from the description of the global trigger. To cancel a global trigger, you need to either add a Cancel node to the [event](./Event), and that node must be executed, or call `IScriptEvent.cancel()` from a [script](./Scripts):
 
 ```js
 function main(e)
@@ -35,15 +43,38 @@ Trigger hotkeys are kind like global triggers, but they are designed to triggere
 
 ## Editing hotkeys
 
-To edit hotkeys, simply press **Edit trigger hotkeys...** button and the Event hotkey editor will show up. To add a trigger hotkey, right click on the left part of the screen and **Add trigger hotkey**. An editor like this will show up:
+To edit hotkeys, simply press on the icon button (that looks like ⬆), and the Trigger hotkey editor will show up. To add a trigger hotkey, right click on the left part of the screen and **Add a trigger hotkey**. An editor like this will show up:
 
-![Trigger hotkey editor](https://i.imgur.com/wNZ4ro1.png)
+![Trigger hotkey editor](https://i.imgur.com/wpTsYPM.png)
 
 Everything there should be straight forward: 
 
 * Click under Keybind label (on **None** label), and you'd be able to set a single key that will trigger the triggers 
 * **Edit triggers...** allows you to setup [trigger blocks](./Trigger) that will be executed when a player will press a key
+* Toggle mode toggles ability to receive additional trigger that determines whether hotkey was pressed or released
 * [Checker](./checker) under **Enabled** label allows you to setup an [expression](./Expressions) or [condition](./Conditions) under which triggers will be triggered
+
+## Toggle mode
+
+When toggle mode is enabled, it allows for trigger hotkeys to be triggered twice: once the hotkey was pressed, and another time when it was released. This feature allows map makers to implement features like charging something, grabbing some objects and then letting it go afterwards, etc.
+
+When toggle mode was enabled, you can detect whether the key was pressed or released using `down` variable. When it's `1`, it was pressed. When it's `0`, it was released. Here is an example of detecting it with a script.
+
+```js
+function main(e)
+{
+    var down = e.getValue("down");
+
+    if (down)
+    {
+        c.send("The key was pressed down.");
+    }
+    else 
+    {
+        c.send("The key was released.");
+    }
+}
+```
 
 # States editor
 
