@@ -58,7 +58,7 @@ Everything there should be straight forward:
 
 When toggle mode is enabled, it allows for trigger hotkeys to be triggered twice: once the hotkey was pressed, and another time when it was released. This feature allows map makers to implement features like charging something, grabbing some objects and then letting it go afterwards, etc.
 
-When toggle mode was enabled, you can detect whether the key was pressed or released using `down` variable. When it's `1`, it was pressed. When it's `0`, it was released. Here is an example of detecting it with a script.
+When toggle mode was enabled, you can detect whether the key was pressed or released using `down` variable. When it's `1`, it was pressed. When it's `0`, it was released. Here is an example of detecting it with a script:
 
 ```js
 function main(e)
