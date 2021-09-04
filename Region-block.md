@@ -48,6 +48,14 @@ However, if you need the accuracy of calculations, so the trigger will act immed
 
 These [triggers](./Trigger) allow you to configure what to do when player enters or exits the region. 
 
+#### Variables
+
+Additionally, `x`, `y` and `z` variables are provided to trigger's context, which are XYZ block position of the region block in the world (but not of the current shape that was entered or exited from). For example, you can use this to teleport player out of the region:
+
+```
+/tp ${subject} ${x - 6} ${y} ${z - 8}
+```
+
 ### Write state
 
 Write state toggles an automatization of writing a state (instead of manually adding a state through on enter/on exit triggers) to the entered player or to server. 
