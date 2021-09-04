@@ -1,4 +1,4 @@
-Trigger is a Mappet block which allows to add [triggers](./Trigger) for when a player left or right clicks on the block. Trigger block can be used for variety of things:
+Trigger is a Mappet block which allows you to add [triggers](./Trigger) for when a player left or right clicks on the block. Trigger block can be used for variety of things:
 
 * Open a dialogue for a player to inspect some kind of item lying on the floor (let's say inspect a skull)
 * Open a dialogue with a crafting table (this will create an immersion of a workbench)
@@ -21,13 +21,23 @@ This **works only in creative** mode.
 
 To configure a trigger block, place it down somewhere, and right click it. You'll see following screen:
 
-![Trigger block's configuration screen](https://i.imgur.com/42o2JOZ.png)
+![Trigger block's configuration screen](https://i.imgur.com/I4fbUC2.png)
 
 ### Left and right click triggers
 
 Left and right click [triggers](./Trigger) allow to setup a trigger which will be executed upon player left clicking and right clicking the block.
 
 In creative mode, however, you **can't test left** click trigger (you'll need to change to survival or adventure mode), because it will break the block. However you can test right click trigger by **sneaking and right clicking** the block.
+
+#### Trigger variables
+
+Additionally, `x`, `y` and `z` variables are provided to trigger's context, which are XYZ block position of the trigger block in the world. For example, if you want to create a relative portal, you could use a command trigger block with following command:
+
+```
+/tp ${subject} ${x} ${y + 10} ${z}
+```
+
+This command will teleport player who left or right clicked, 10 blocks above the trigger block itself. Using `/tp ${subject} ~ ~10 ~` will not be a good idea, as it will teleport 10 blocks above relative to player, and if you have a trigger block in a 3x3x3 location, the player could activate it from a corridor, and they will be teleported somewhere into the wall or void.
 
 ## Collidable
 
