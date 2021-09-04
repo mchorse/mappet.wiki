@@ -17,7 +17,7 @@ List below of breaking changes:
     * Added `/mp morph add entity <target> <expiration> <rotate> <x> <y> <z> <yaw> <pitch> <morph>` command that spawns 
     * Added `/mp morph add world <expiration> <x> <y> <z> <yaw> <pitch> <morph>` command
     * Added `IScriptEntity.displayMorph()` and `IScriptWorld.displayMorph()` (these two methods have multiple method variants)
-* Added new scripting methods:
+* Added new [scripting](./Scripts) methods:
     * Added `IScriptPlayer.setXp(int, int)`, `IScriptPlayer.addXp(int)`, `IScriptPlayer.getXpLevel()`, and `IScriptPlayer.getXpPoints()` which allow to access player's experience
     * Added `IScriptEntity.setFallDistance(float)` and `IScriptEntity.getFallDistance()` which allow to access entity's fall distance (you can reset fall damage when teleporting using `.setFallDistance(0)`
     * Added `IScriptEntity.swingArm(int)` to trigger entity's arm hitting animation
@@ -27,7 +27,7 @@ List below of breaking changes:
     * Added `IScriptPlayer.playSound(String, double, double, double, float, float)` to play sound event only to specific person
     * Added `IScriptPlayer.playRelativeSound(String, float, float)` to play sound event without position in the world
     * Added `IScriptPlayer.setupHUD(String)`, `IScriptPlayer.changeHUDMorph(String, int, AbstractMorph)`, `IScriptPlayer.changeHUDMorph(String, int, INBTCompound)`, `IScriptPlayer.closeAllHUD()`, and `IScriptPlayer.closeHUD(String)` to manage HUD scenes through scripting API
-* Added new global triggers:
+* Added new [global triggers](./Server-settings#global-triggers):
     * Added player respawn trigger
     * Added entity death trigger
     * Added left click block trigger (works only for survival mode left clicks)
@@ -39,7 +39,7 @@ List below of breaking changes:
 * Added default display title to Trigger node that shows how many triggers that node has
 * Added how many triggers do global triggers have in the list
 * Added custom data option to event, dialogue and script triggers
-* Added `x`, `y`, and `z` variables for trigger and region blocks that represent trigger or region block's position in the world
+* Added `x`, `y`, and `z` variables for [trigger](./Trigger-block#trigger-variables) and [region](./Region-block#variables) blocks that represent trigger or region block's position in the world
 * Removed locked icon and black overlay for item slot UI element when it's disabled
 
 ## 🩹 Fixes
