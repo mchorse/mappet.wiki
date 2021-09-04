@@ -88,9 +88,9 @@ After a new row will be added, there will be 4 different fields:
 
 ![State row](https://i.imgur.com/OKdjh6z.png)
 
-1. State's key.
-2. Upon clicking changes state's value type between number and string.
+1. State's key, it can't be duplicate of another state's key. If you input a duplicate, then it will ignore the key change and will light up red.
+2. Upon clicking, it changes state's value type between a number and a string type.
 3. State's value.
-4. Upon clicking removes this state from states.
+4. Upon clicking, it removes this state from the states list.
 
 When editing state's key, make sure you don't leave it empty or have a same name as another state. It will turn red if the state's key you inputted is invalid.
