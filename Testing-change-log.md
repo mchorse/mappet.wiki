@@ -2,6 +2,36 @@ This document covers technical changes made to Mappet over testing periods so th
 
 When updating, **make sure to ⚠ BACKUP ⚠ your worlds**!
 
+# `-rc5` to `0.1`
+
+## 🔨 Breaking changes
+
+There are none that are known.
+
+## 🥵 New features 
+
+* Added new [scripting](./Scripts) methods:
+    * Added `IScriptBlockState.isAir()`
+    * Added `IScriptWorld.hasTileEntity(int, int, int)` and `IScriptWorld.getTileEntity(int, int, int)`
+    * Added `IScriptTileEntity`, which allows to work with a tile entity
+    * Added `IScriptEvent.getPlayer()` and `IScriptEvent.getNPC()`
+    * Added `IScriptItemStack.setCount(int)` and `IScriptItemStack.setMeta(int)`
+* Added expression parsing (`${...}`) to state objective messages
+* Added On close trigger for dialogues
+
+## 💡 QoL
+
+* Added any entity for <target> for commands that accept only players or server (i.e. `/mp script exec`, `/mp event trigger`, etc.)
+* Added Once toggle to region block (under write states), which allows to make region block work only once
+* Added multi-line fields to dialogue reaction and reply nodes
+* Added saving of the scrolled position in the script editor
+* Added keybind to toggle word wrap in script editor (`Ctrl + P`)
+
+## 🩹 Fixes
+
+* Fixed morph trigger block to work with NPCs
+* Fixed objective message can't be longer than `40` characters (increased limit to `1000` characters)
+
 # `-rc4` to `-rc5`
 
 ## 🔨 Breaking changes
