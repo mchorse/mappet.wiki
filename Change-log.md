@@ -2,6 +2,15 @@ This document covers technical changes made to Mappet over testing periods so th
 
 When updating, **make sure to ⚠ BACKUP ⚠ your worlds**!
 
+# `0.1` to `0.1.1`
+
+* Added `IScriptServer.getPlayer(String)` [scripting](./Scripts) method
+* Added Expression condition block (where you can check against arbitrary [expression](./Expressions))
+* Added skip if completed option for quest dialogue nodes
+* Fixed crashes when selecting an empty morph in some places within Mappet dashboard panels
+* Fixed condition `and` and `or` labels showing the incorrect value (it showed previous' or mode instead of current's)
+* Fixed server side crash on start up due to scripts
+
 # `-rc5` to `0.1`
 
 ## 🔨 Breaking changes
