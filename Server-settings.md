@@ -67,11 +67,11 @@ function main(e)
 
     if (down)
     {
-        c.send("The key was pressed down.");
+        e.send("The key was pressed down.");
     }
     else 
     {
-        c.send("The key was released.");
+        e.send("The key was released.");
     }
 }
 ```
