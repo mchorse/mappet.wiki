@@ -1,5 +1,37 @@
 Expression is a special line of code (or rather mathematical expression) that allows to check for specific conditions. Expressions support full power of McLib's math parser, which supports basic arithmetic operations (`+`, `-`, `*`, `/`), math functions (`abs()`, `sin()`, `cos()`, `sqrt()`, etc.) and many other things. For more information check out [this page](https://github.com/mchorse/aperture/wiki/Math-Expressions).
 
+## Parsed expressions
+
+Parsed expressions are present in [events](./Events) and [dialogues](./Dialogues). These wrapped in `${...}` allow you to substitute an expression inside of a text field, with the result of that expression. For example: if you attach to global `Player: chat message` trigger (in [server settings](./Server-settings)) to an event, its variable `message` will be available within expressions (and also in [scripts](./Scripts) via `IScriptEvent.getValue(String)`):
+
+![Parsed expression in the command node](https://i.imgur.com/FUnh5ge.png)
+
+Where parsed expressions are supported, which should be in: 
+
+* Command's node command text field
+* Trigger's node custom data text field
+* Reaction's/reply's content text field
+* Quest chain's subject text field
+
+Any of the functions described below can be used. Beside that, values that came from trigger node's `Custom data` and global trigger's `Available particles` should be accessible via variable name, like `${message}` from the chat trigger in the screenshot above.
+
+### Special variables
+
+Beside variables mentioned above, there will be also following variables available in the context:
+
+* `subject`, first entity's UUID (which can be used with for entity `<target>` selector arguments)
+* `subject_name`, first entity's display name
+* `object`, second entity's UUID
+* `object_name`, second entity's display name
+* `player`, first player's (could be either `subject` or `object`) UUID
+* `player_name`, first player's (could be either `subject_name` or `object_name`) display_name
+* `npc`, first Mappet NPC's (could be either `subject` or `object`) UUID
+* `npc_name`, first Mappet NPC's (could be either `subject_name` or `object_name`) display_name
+
+If there are no entity was passed in the context, obviously all of the variables will be empty strings. Obviously, if neither subject or object is a player entity nor an NPC, `player*` and `npc*` variables will be empty strings. See also [this section](./Events#event-context) on events page.
+
+## Mappet's expression functions
+
 Beside that, expressions support special features that allow to connect it with other Mappet's features. Here is a full list of them:
 
 ### Quest functions
