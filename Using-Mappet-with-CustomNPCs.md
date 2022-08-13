@@ -23,7 +23,7 @@ function interact(event)
 }
 ```
 
-Where `dialogue_id` is [dialogue](./Dialogues)'s ID (name in the sidebar). This tip is possible thanks to Jvonlins!
+Where `dialogue_id` is [dialogue](./Dialogues)'s ID (name in the sidebar). This tip is possible thanks to **Jvonlins**!
 
 ## 3. Quests kill objective featuring a CustomNPCs' NPC
 
