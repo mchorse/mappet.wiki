@@ -42,3 +42,4 @@
 * [Trigger](./Trigger)
 * [Mappet target selectors](./Mappet-target-selectors)
 * [Mappet sound events](./Mappet-sound-events)
+* [Using Mappet with CustomNPCs](./Using-Mappet-with-CustomNPCs)
