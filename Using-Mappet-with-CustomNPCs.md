@@ -49,6 +49,8 @@ Where `quest_target` could be literally any string key, and `1` could also be di
 3. Insert into Matching NBT: `{ForgeData:{quest_target:1}}`.
 4. Change Count to something other than `0`.
 
-After that, this quest should be able to recognize killing of a NPC you configured with `quest_target` data script as a kill objective. If you can't kill a CustomNPCs' NPC, use the **Npc Wand** item on it, click Advanced tab, Factions, and pick Aggressive. After that, you should be able to kill that NPC (you may want to change Stats > Respawn options as well).
+After that, this quest should be able to recognize killing of an NPC you configured with `quest_target` data script as a kill objective. If you can't kill a CustomNPCs' NPC, use the **Npc Wand** item on it, click Advanced tab, Factions, and pick Aggressive. After that, you should be able to kill that NPC (you may want to change Stats > Respawn options as well).
 
 For different NPCs, you can give them different values other than `quest_target` or `1`. When changing that for different NPCs, make sure to reflect those changes in Matching NBT field.
+
+Special thanks to **dyamo** for giving a tip to use `ForgeData` to match the kill objective with an NPC.
