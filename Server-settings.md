@@ -76,6 +76,29 @@ function main(e)
 }
 ```
 
+## `key` variable
+
+Hotkey triggers also include `key` variable into the trigger context, which is the LWJGL keycode of the pressed/released key by a client. For full list, see [this page](https://minecraft.fandom.com/wiki/Key_codes#Before_1.13). Using this trigger context variable, you can use it in scripts/events to handle multiple keycodes into a single place. Consider following script:
+
+```js
+function main(e)
+{
+    var key = e.getValue("key");
+    var player = e.getPlayer();
+
+    if (key === 32) // D
+    {
+        e.send(player.getName() + " pressed D");
+    }
+    else if (key === 45) // X
+    {
+        e.send(player.getName() + " pressed X");
+    }
+}
+```
+
+It would work only if you attached two hotkey triggers to `D` and `X` keys to the same script.
+
 # States editor
 
 The [states](./States) editor on the left allows you to edit server (global) and player states. Here is how it looks like:
